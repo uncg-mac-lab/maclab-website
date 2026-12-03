@@ -1,0 +1,12 @@
+<section class="news" aria-labelledby="news-heading">
+  <h2 id="news-heading">News</h2>
+  <ul class="news-list">
+    {% assign items = site.data.news | sort: "date" | reverse %}
+    {% for item in items limit: include.limit %}
+    <li>
+      <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%b %-d, %Y" }}</time>
+      <span>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

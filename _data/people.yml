@@ -1,0 +1,38 @@
+# Lab members. To add someone, copy a block (from "- name:" down) and edit it.
+#
+#   group: pi, postdoc, grad, undergrad, staff or alumni (controls the heading
+#          they appear under on the People page)
+#   photo: a file name in assets/img/people/, e.g. smith.jpg (square, about
+#          400x400 px). Leave blank to show initials instead.
+#   email and bio are optional.
+
+- name: Firstname Lastname
+  role: Principal Investigator
+  group: pi
+  photo:
+  email: "[email]@uncg.edu"
+  bio: >-
+    Replace with a short bio: research interests, background, and anything
+    else you want visitors to know.
+
+- name: Grad Student
+  role: PhD student
+  group: grad
+  photo:
+  email:
+  bio: >-
+    Replace with a one- or two-sentence bio.
+
+- name: Undergrad Assistant
+  role: Undergraduate research assistant
+  group: undergrad
+  photo:
+  email:
+  bio:
+
+- name: Former Member
+  role: "PhD 2025, now at [Institution]"
+  group: alumni
+  photo:
+  email:
+  bio:

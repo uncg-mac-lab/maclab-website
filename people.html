@@ -1,0 +1,32 @@
+---
+layout: default
+title: People
+permalink: /people/
+# Headings on this page, in order. Each person in _data/people.yml appears
+# under the heading whose key matches their "group".
+groups:
+  - key: pi
+    heading: Principal Investigator
+  - key: postdoc
+    heading: Postdoctoral Researchers
+  - key: grad
+    heading: Graduate Students
+  - key: staff
+    heading: Staff
+  - key: undergrad
+    heading: Undergraduate Research Assistants
+  - key: alumni
+    heading: Alumni
+---
+
+{% for g in page.groups %}
+  {% assign members = site.data.people | where: "group", g.key %}
+  {% if members.size > 0 %}
+  <h2>{{ g.heading }}</h2>
+  <div class="people-grid">
+    {% for person in members %}
+      {% include person.html person=person %}
+    {% endfor %}
+  </div>
+  {% endif %}
+{% endfor %}

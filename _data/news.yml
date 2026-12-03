@@ -1,0 +1,5 @@
+# News items shown on the home page (newest first, up to 5).
+# Dates are YYYY-MM-DD. The text can use Markdown, e.g. [a link](https://...).
+
+- date: 2026-12-02
+  text: "The new lab website is live."

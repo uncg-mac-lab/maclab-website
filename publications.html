@@ -1,0 +1,24 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+
+{% assign by_year = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+{% for group in by_year %}
+<h2>{{ group.name }}</h2>
+<ul class="pub-list">
+  {% for pub in group.items %}
+  <li>
+    {{ pub.authors }} ({{ pub.year }}). <span class="pub-title">{{ pub.title }}</span>. <em>{{ pub.venue }}</em>.
+    {% if pub.doi or pub.pdf or pub.url %}
+    <span class="pub-links">
+      {% if pub.doi %}<a href="https://doi.org/{{ pub.doi }}">DOI</a>{% endif %}
+      {% if pub.pdf %}<a href="{{ pub.pdf | prepend: '/assets/pdf/' | relative_url }}">PDF</a>{% endif %}
+      {% if pub.url %}<a href="{{ pub.url }}">Link</a>{% endif %}
+    </span>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}

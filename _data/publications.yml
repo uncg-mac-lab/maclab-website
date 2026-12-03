@@ -1,0 +1,22 @@
+# Publications, listed on the Publications page grouped by year (newest first).
+# To add one, copy a block and edit it.
+#
+#   doi: just the DOI itself, e.g. 10.1037/xge0001234 (optional)
+#   pdf: a file name in assets/pdf/ (optional)
+#   url: any other link, e.g. a preprint (optional)
+
+- year: 2026
+  authors: "Lastname, A., & Lastname, B."
+  title: "Title of a recent paper"
+  venue: "Journal Name, 12(3), 45–67"
+  doi:
+  pdf:
+  url:
+
+- year: 2025
+  authors: "Lastname, A., Lastname, C., & Lastname, B."
+  title: "Title of another paper"
+  venue: "Journal Name, 8(1), 1–20"
+  doi:
+  pdf:
+  url:

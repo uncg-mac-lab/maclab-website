@@ -1,0 +1,35 @@
+# Site settings. After changing this file, the live site updates on the next push.
+
+title: MAC Lab
+tagline: "[One-line description of what the lab studies]"
+description: >-
+  The MAC Lab at the University of North Carolina at Greensboro.
+university: University of North Carolina at Greensboro
+department: "[Department name]"
+email: "[lab-email]@uncg.edu"
+
+# Where the site is served. If the repository is renamed to
+# uncg-mac-lab.github.io, set baseurl to "" (empty).
+url: "https://uncg-mac-lab.github.io"
+baseurl: "/maclab-website"
+
+# Top navigation, in order.
+nav:
+  - title: People
+    url: /people/
+  - title: Research
+    url: /research/
+  - title: Publications
+    url: /publications/
+  - title: Join
+    url: /join/
+  - title: Contact
+    url: /contact/
+
+markdown: kramdown
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
