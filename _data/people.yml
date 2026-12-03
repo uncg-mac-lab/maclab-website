@@ -10,7 +10,7 @@
 - name: Chris Wahlheim
   role: Director; Associate Professor of Psychology
   group: pi
-  photo:
+  photo: chris-wahlheim.jpg
   email: cnwahlhe@uncg.edu
   bio: Dr. Wahlheim is a first generation college graduate who earned an A. A. degree at Black
     Hawk College, and B.S. and M.S. degrees at Illinois State University. He completed his
@@ -28,7 +28,7 @@
 - name: Samuel Cox
   role: PhD student
   group: grad
-  photo:
+  photo: samuel-cox.jpg
   email:
   bio: Samuel is a third-year PhD student who is excited to begin working in the Memory and
     Cognition Lab at UNC Greensboro. He received his B.A. in Cognitive and Behavioral Science
@@ -42,7 +42,7 @@
 - name: Amanda Kane
   role: Master's student
   group: grad
-  photo:
+  photo: amanda-kane.jpg
   email:
   bio: 'Amanda is a first-year master’s student in the Memory and Cognition Lab and is excited
     to begin her studies at UNCG. She earned her B.S. in Experimental Psychology, with a minor
@@ -56,7 +56,7 @@
 - name: Bayley Wellons
   role: PhD student
   group: grad
-  photo:
+  photo: bayley-wellons.jpg
   email:
   bio: Bayley is a third-year PhD student in the Memory and Cognition Lab. She completed her
     B.A. in psychology and minor in computer science at UNCG and is excited to continue her
@@ -67,7 +67,7 @@
 - name: Hansika Alampally
   role: Undergraduate research assistant
   group: undergrad
-  photo:
+  photo: hansika-alampally.jpg
   email:
   bio: Hansika is a freshman at UNC Greensboro majoring in Biology with a Human Body concentration
     and minoring in Chemistry. She graduated from Reagan High School in 2026 and is a pre‑med
@@ -80,7 +80,7 @@
 - name: Mallalai Battle
   role: Undergraduate research assistant
   group: undergrad
-  photo:
+  photo: mallalai-battle.jpg
   email:
   bio: Mallalai is a junior at UNC Greensboro, pursuing a Bachelor of Science in Psychology
     on the pre-med track, with minors in Philosophy and Chemistry. After graduation, she hopes
@@ -90,7 +90,7 @@
 - name: Safa Choudry
   role: Post-baccalaureate research assistant
   group: undergrad
-  photo:
+  photo: safa-choudry.jpg
   email:
   bio: Safa is a post-bacc with a B.S. in psychology. She is interested in clinical and cognitive
     psychology and plans to conduct research in both fields in the future. In her free time,
@@ -100,7 +100,7 @@
 - name: Jolianny Corcino Martinez
   role: Undergraduate research assistant
   group: undergrad
-  photo:
+  photo: jolianny-corcino-martinez.jpg
   email:
   bio: Jolianny is a senior at UNC Greensboro majoring in Psychology and Information Science,
     with concentrations in Organizational and Community Informatics and Information Analytics,
@@ -115,7 +115,7 @@
 - name: Faith Maksoud
   role: Post-baccalaureate research assistant
   group: undergrad
-  photo:
+  photo: faith-maksoud.jpg
   email:
   bio: Faith is a post-baccalaureate student in the Memory and Cognition Lab. She graduated
     from UNC Chapel Hill with B.S. in neuroscience and B.A. in mathematics with a minor in
@@ -126,7 +126,7 @@
 - name: Nakierra Reid
   role: Undergraduate research assistant
   group: undergrad
-  photo:
+  photo: nakierra-reid.jpg
   email:
   bio: Nakierra is a junior at UNCG pursuing a B.S in psychology with a minor in sociology.
     She is interested in forensics and cognitive psychology and hopes to gain more knowledge
@@ -137,7 +137,7 @@
 - name: Serina Serrano
   role: Undergraduate research assistant
   group: undergrad
-  photo:
+  photo: serina-serrano.jpg
   email:
   bio: Serina Serrano is a senior in the Memory and Cognition Lab. While working towards her
     B.S in psychology and a minor in sociology, she looks forward to expanding her knowledge
@@ -149,7 +149,7 @@
 - name: Julia Vanella
   role: Undergraduate research assistant
   group: undergrad
-  photo:
+  photo: julia-vanella.jpg
   email:
   bio: Julia is a freshman at UNC Greensboro pursuing a Bachelor of Science in Nursing. Long-term
     Julia hopes to go on to graduate school to become a Family Nurse Practitioner. Julia is
@@ -161,7 +161,7 @@
 - name: Paige Kemp
   role: PhD 2024
   group: alumni
-  photo:
+  photo: paige-kemp.jpg
   email:
   bio: Paige earned her PhD in 2024. She is currently a Data Analyst at the Baltic Exchange,
     a key player in the international freight shipping industry, based in London. In this
@@ -171,7 +171,7 @@
 - name: Jong Won Lee
   role: Master's 2021
   group: alumni
-  photo:
+  photo: jong-won-lee.jpg
   email:
   bio: Jong Won earned his Master's degree in 2021. He is currently a PhD student in the Biostatistics
     department at Medical College of Wisconsin.
@@ -179,7 +179,7 @@
 - name: Sydney Garlitch
   role: PhD 2022
   group: alumni
-  photo:
+  photo: sydney-garlitch.jpg
   email:
   bio: Sydney earned her PhD in 2022. She is currently an Affiliate Professor in the Psychology
     Department at Grand Valley State University.
@@ -187,7 +187,7 @@
 - name: Aaron Goldman
   role: Master's 2026
   group: alumni
-  photo:
+  photo: aaron-goldman.jpg
   email:
   bio: Aaron earned his Master's degree in 2026. He is currently a PhD student in political
     science at Stony Brook University.
@@ -195,7 +195,7 @@
 - name: Sydney Smith
   role: Master's 2021
   group: alumni
-  photo:
+  photo: sydney-smith.jpg
   email:
   bio: Sydney earned her Master's degree in 2021. She is currently a brand strategist and
     social listening expert at CR legal team.
@@ -203,7 +203,7 @@
 - name: Tim Alexander
   role: Master's 2019
   group: alumni
-  photo:
+  photo: tim-alexander.jpg
   email:
   bio: Tim earned his Master's degree in 2019. He is currently a freelance data analyst and
     voiceover talent in Los Angeles, CA.

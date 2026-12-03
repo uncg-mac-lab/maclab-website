@@ -10,12 +10,18 @@ permalink: /publications/
 <ul class="pub-list">
   {% for pub in group.items %}
   {% assign last_char = pub.title | slice: -1 %}
+  {% if pub.pdf %}
+    {% assign title_url = pub.pdf | prepend: '/assets/pdf/' | relative_url %}
+  {% else %}
+    {% assign title_url = pub.link %}
+  {% endif %}
   <li>
     {{ pub.authors }} ({{ pub.year }}).
-    {% if pub.link %}<a class="pub-title" href="{{ pub.link }}">{{ pub.title }}</a>{% else %}<span class="pub-title">{{ pub.title }}</span>{% endif %}{% if last_char != "?" %}.{% endif %}
+    {% if title_url %}<a class="pub-title" href="{{ title_url }}">{{ pub.title }}</a>{% else %}<span class="pub-title">{{ pub.title }}</span>{% endif %}{% if last_char != "?" %}.{% endif %}
     <em>{{ pub.venue }}</em>.
-    {% if pub.osf or pub.data %}
+    {% if pub.doi or pub.osf or pub.data %}
     <span class="pub-links">
+      {% if pub.doi %}<a href="https://doi.org/{{ pub.doi }}">DOI</a>{% endif %}
       {% if pub.osf %}<a href="{{ pub.osf }}">OSF</a>{% endif %}
       {% if pub.data %}<a href="{{ pub.data }}">Data</a>{% endif %}
     </span>

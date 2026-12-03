@@ -1,17 +1,23 @@
 # Publications, listed on the Publications page grouped by year (newest first).
 # To add one, copy a block and edit it. Entries within a year appear in the
-# order listed here.
+# order listed here. Citation details were checked against Crossref on
+# December 2, 2026.
 #
-#   link: where the title links (a PDF in assets/pdf/ or a preprint URL)
-#   osf:  OSF project page
-#   data: data set link (optional)
-#   note: shown after the citation, e.g. an award (optional)
+#   venue: journal, volume(issue), pages -- or "Journal. Advance online publication"
+#   doi:   just the DOI, e.g. 10.3758/s13421-024-01560-1 (shown as a DOI link)
+#   pdf:   a file name in assets/pdf/ (the title links to it)
+#   link:  where the title links when there is no pdf, e.g. a preprint
+#   osf:   OSF project page
+#   data:  data set link (optional)
+#   note:  shown after the citation, e.g. an award (optional)
 
 - year: 2026
   authors: Goldman, A. C., Leonard, A. M., Kemp, P. L., & Wahlheim, C. N.
-  title: Reminders of false information during correction enhance subsequent memory in older
+  title: Reminders of false information during corrections enhance subsequent memory in older
     and younger adults
-  venue: Psychology & Aging
+  venue: Psychology and Aging. Advance online publication
+  doi: 10.1037/pag0001054
+  pdf:
   link: https://osf.io/preprints/psyarxiv/b72pk_v1
   osf: https://osf.io/n2m3p
 
@@ -19,223 +25,283 @@
   authors: Seo, M. S., Wahlheim, C. N., & Giovanello, K. S.
   title: Stronger mnemonic prediction errors can disproportionately impair memory updating
     in older adults
-  venue: 'Journal of Experimental Psychology: General'
+  venue: 'Journal of Experimental Psychology: General. Advance online publication'
+  doi: 10.1037/xge0002026
+  pdf:
   link: https://osf.io/preprints/psyarxiv/gcr8a_v1
   osf: https://osf.io/3pj9u/
 
 - year: 2026
-  authors: Wahlheim, C.N., Ward, G., & Cox, S. W.
+  authors: Wahlheim, C. N., Ward, G., & Cox, S. W.
   title: Retroactive facilitation and change awareness across lags and retention intervals
-  venue: Journal of Memory and Language
+  venue: Journal of Memory and Language, 151, Article 104796
+  doi: 10.1016/j.jml.2026.104796
+  pdf:
   link: https://osf.io/preprints/psyarxiv/xydv8_v2
   osf: https://osf.io/cvmqx/
 
 - year: 2026
   authors: Cox, S. W., Kelley, C. M., Antony, J. W., & Wahlheim, C. N.
-  title: Test delay and change awareness moderate proactive and retroactive memory effects
-  venue: Memory & Cognition
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_a21df5a5b63c4107a12411eb87a72937.pdf
+  title: Test delay and change awareness moderate retroactive and proactive memory effects
+  venue: Memory & Cognition, 54(7), 2633–2659
+  doi: 10.3758/s13421-026-01903-4
+  pdf: cox-2026-test-delay-and-change-awareness.pdf
+  link:
   osf: https://osf.io/euqmj/
 
 - year: 2026
   authors: Fiedler, J. L., Giovanello, K. S., Wiley, R. W., & Wahlheim, C. N.
-  title: The role of context-cued study-phase retrievals in episodic memory updating
-  venue: Memory & Cognition
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_7ed4bd91a6664c3394118be44ebe8471.pdf
+  title: A role for context-cued study-phase retrievals in episodic memory updating
+  venue: Memory & Cognition, 54(7), 2552–2570
+  doi: 10.3758/s13421-025-01834-6
+  pdf: fiedler-2026-the-role-of-context-cued.pdf
+  link:
   osf: https://osf.io/2q7ry/
 
 - year: 2026
   authors: Wahlheim, C. N., Kemp, P. L., Wiley, R. W., & Engelhardt, A. M.
   title: 'Sustaining corrected beliefs in false news headlines over time: The roles of correction
     format and recognizing corrections'
-  venue: Memory & Cognition
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_e43e05f867a34c6c9953b8cc3b136535.pdf
+  venue: Memory & Cognition, 54(7), 2513–2537
+  doi: 10.3758/s13421-025-01760-7
+  pdf: wahlheim-2026-sustaining-corrected-beliefs-in-false.pdf
+  link:
   osf: https://osf.io/37vtp/
 
 - year: 2026
   authors: Wahlheim, C. N., & Richmond, L. L.
   title: Memory-based similar lure rejections promote subsequent memory for relative recency
-  venue: Learning & Memory
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_7d2825582dab4d028998e9002e81fcef.pdf
+  venue: Learning & Memory, 33(5), Article a054162
+  doi: 10.1101/lm.054162.125
+  pdf: wahlheim-2026-memory-based-similar-lure-rejections.pdf
+  link:
   osf: https://osf.io/79ney/overview
 
 - year: 2026
   authors: Wahlheim, C. N., Dobbins, I. G. & Wellons, B. M.
   title: Mnemonic discrimination language evinces recollection rejection of similar lures
-  venue: 'Journal of Experimental Psychology: Learning, Memory, and Cognition, 52, 1328-1347'
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_47307ace61584e068d432c7800cf8816.pdf
+  venue: 'Journal of Experimental Psychology: Learning, Memory, and Cognition, 52(8), 1328–1347'
+  doi: 10.1037/xlm0001556
+  pdf: wahlheim-2026-mnemonic-discrimination-language-evinces-recollection.pdf
+  link:
   osf: https://osf.io/g5t9a/
 
 - year: 2026
   authors: Parks, C. M., Yonelinas, A. P., & Wahlheim, C. N.
   title: Towards a unified theory of false memory for similar episodes
-  venue: Psychonomic Bulletin & Review, 33:88
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_475697313513418f97dc0d18fb009393.pdf
+  venue: Psychonomic Bulletin & Review, 33(2), Article 88
+  doi: 10.3758/s13423-025-02855-7
+  pdf: parks-2026-towards-a-unified-theory-of.pdf
+  link:
   osf: https://osf.io/39rs6/
 
 - year: 2025
   authors: Wellons, B. M. & Wahlheim, C. N.
   title: 'Misinformation reminders enhance belief updating and memory for corrections: The
     role of attention during encoding revealed by eye tracking'
-  venue: 'Cognitive Research: Principles and Implications, 10:39'
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_288cad3d2a564b61bba645622f0543e6.pdf
+  venue: 'Cognitive Research: Principles and Implications, 10(1), Article 39'
+  doi: 10.1186/s41235-025-00649-y
+  pdf: wellons-2025-misinformation-reminders-enhance-belief-updating.pdf
+  link:
   osf: https://osf.io/jfvea/
 
 - year: 2025
   authors: Wahlheim, C. N., & Zacks, J. M.
   title: Memory updating and the structure of event representations
-  venue: Trends in Cognitive Sciences, 29:4
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_d3d66b3e989742038f3049636a035740.pdf
+  venue: Trends in Cognitive Sciences, 29(4), 380–392
+  doi: 10.1016/j.tics.2024.11.008
+  pdf: wahlheim-2025-memory-updating-and-the-structure.pdf
+  link:
   osf:
 
 - year: 2025
   authors: Hertel, P. T., Wahlheim, C. N., Kramer, G. M., & Padgett, F. L.
-  title: 'Remembering change: Interdependence between change awareness and meaningful connections
+  title: 'Remembering change: Interdependence between change awareness and meaningful connection
     in achieving proactive facilitation'
-  venue: Memory & Cognition, 53, 1305–1316
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_4b68f3f08233466ab54417c8f0e900da.pdf
+  venue: Memory & Cognition, 53(4), 1305–1316
+  doi: 10.3758/s13421-024-01651-3
+  pdf: hertel-2025-remembering-change-interdependence-between-change.pdf
+  link:
   osf: https://osf.io/zm9aq/
 
 - year: 2025
   authors: Wahlheim, C. N., Fiedler, J. L., Garlitch, S. M., & Weidler, B. J.
   title: Self-reported attention to changes and associations with episodic memory updating
-  venue: Journal of Memory and Language, 140, 104577
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_ace19d9e40a94e768b897535739c2050.pdf
+  venue: Journal of Memory and Language, 140, Article 104577
+  doi: 10.1016/j.jml.2024.104577
+  pdf: wahlheim-2025-self-reported-attention-to-changes.pdf
+  link:
   osf: https://osf.io/sdvgb/
 
 - year: 2024
   authors: Banavar, N. V., Noh, S. M., Wahlheim, C. N., Cassidy, B. C., Kirwan, B., Stark,
     C., & Bornstein, A.
   title: A response time model of the three-choice Mnemonic Similarity Task provides stable,
-    mechanistically interpretable individual-differences measures
-  venue: Frontiers in Human Neuroscience, 18
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_0e30575b755144d7a1562167a511ee7b.pdf
+    mechanistically interpretable individual-difference measures
+  venue: Frontiers in Human Neuroscience, 18, Article 1379287
+  doi: 10.3389/fnhum.2024.1379287
+  pdf: banavar-2024-a-response-time-model-of.pdf
+  link:
   osf:
 
 - year: 2024
   authors: Kemp, P. L., Loaiza, V. M., Kelley, C. M., & Wahlheim, C. N.
   title: 'Correcting fake news headlines after repeated exposure: Memory and belief accuracy
     in younger and older adults'
-  venue: 'Cognitive Research: Principles and Implications, 9:55'
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_6fc77ea75a984461b9eb995ac5217cdc.pdf
+  venue: 'Cognitive Research: Principles and Implications, 9(1), Article 55'
+  doi: 10.1186/s41235-024-00585-3
+  pdf: kemp-2024-correcting-fake-news-headlines-after.pdf
+  link:
   osf: https://osf.io/vqwtu/
 
 - year: 2024
   authors: Wahlheim, C. N., Garlitch, S. M., Mohamed, R. M., & Weidler, B. J.
   title: Associations among attentional state, retrieval quality, and mnemonic discrimination
-  venue: Journal of Memory and Language, 139, 104554
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_be1e6b6bd4144d338fbf0d0a8ec1cce7.pdf
+  venue: Journal of Memory and Language, 139, Article 104554
+  doi: 10.1016/j.jml.2024.104554
+  pdf: wahlheim-2024-associations-among-attentional-state-retrieval.pdf
+  link:
   osf: https://osf.io/fxzb6/
 
 - year: 2024
   authors: Bennion, K. A., Phong, J., Le, M., Cheng, K., Wahlheim, C. N., & Antony, J. W.
   title: Semantic relatedness proactively benefits learning, memory, and interdependence across
     episodes
-  venue: eLife, 13
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_03b8227a9414438bbc55742d82adc057.pdf
+  venue: eLife, 13, Article RP95480
+  doi: 10.7554/elife.95480.3
+  pdf: bennion-2024-semantic-relatedness-proactively-benefits-learning.pdf
+  link:
   osf:
 
 - year: 2024
   authors: Kemp, P. L., Sinclair, A. H., Adcock, R. A., & Wahlheim, C. N.
   title: Memory and belief updating following complete and partial reminders of fake news
-  venue: 'Cognitive Research: Principles and Implications, 9:28'
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_417e3af986dd411a8c5aa337427952d8.pdf
+  venue: 'Cognitive Research: Principles and Implications, 9(1), Article 28'
+  doi: 10.1186/s41235-024-00546-w
+  pdf: kemp-2024-memory-and-belief-updating-following.pdf
+  link:
   osf: https://osf.io/pes2y/
 
 - year: 2024
   authors: Kemp, P. L., Goldman, A. C., & Wahlheim, C. N.
   title: 'On the role of memory in misinformation corrections: Repeated exposure, correction
     durability, and source credibility'
-  venue: Current Opinion in Psychology, 56,101783
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_f4f5160067da463790bbffdf735bb6be.pdf
+  venue: Current Opinion in Psychology, 56, Article 101783
+  doi: 10.1016/j.copsyc.2023.101783
+  pdf: kemp-2024-on-the-role-of-memory.pdf
+  link:
   osf:
 
 - year: 2024
   authors: Healey, M. K., & Wahlheim, C. N.
   title: 'PEPPR: A post-encoding pre-production reinstatement model of dual-list free recall'
-  venue: Memory & Cognition, 52, 163-181
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_47b5f2a046d348ad90d47e6dd21f4d17.pdf
+  venue: Memory & Cognition, 52(1), 163–181
+  doi: 10.3758/s13421-023-01453-z
+  pdf: healey-2024-peppr-a-post-encoding-pre.pdf
+  link:
   osf: https://osf.io/kd9c5/
 
 - year: 2023
   authors: Kemp, P. L., Loaiza, V. M., & Wahlheim, C. N.
-  title: Testing can enhance episodic memory updating for younger and older adults
-  venue: Psychology & Aging, 38, 656-669
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_da7fbb56d8774042bf239c958fb816d4.pdf
+  title: Testing can enhance episodic memory updating in younger and older adults
+  venue: Psychology and Aging, 38(7), 656–669
+  doi: 10.1037/pag0000776
+  pdf: kemp-2023-testing-can-enhance-episodic-memory.pdf
+  link:
   osf: https://osf.io/bxhwa/
 
 - year: 2023
   authors: Sahakyan, L., Wahlheim, C. N., & Kwapil, T. R.
   title: Mnemonic discrimination deficits in multidimensional schizotypy
-  venue: Hippocampus, 33, 1139-1153
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_4f2861110a114ad5a5fe07b956bdca2c.pdf
+  venue: Hippocampus, 33(10), 1139–1153
+  doi: 10.1002/hipo.23566
+  pdf: sahakyan-2023-mnemonic-discrimination-deficits-in-multidimensional.pdf
+  link:
   osf: https://osf.io/tzdk3/
 
 - year: 2023
   authors: Stawarczyk, D., Wahlheim, C. N., & Zacks, J. M.
   title: 'Adult age differences in event memory updating: The roles of prior-event retrieval
     and prediction'
-  venue: Psychology & Aging, 38, 519-533
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_687f226286b94db59b674e8c52ebfccb.pdf
+  venue: Psychology and Aging, 38(6), 519–533
+  doi: 10.1037/pag0000767
+  pdf: stawarczyk-2023-adult-age-differences-in-event.pdf
+  link:
   osf: https://osf.io/5pn67
 
 - year: 2023
   authors: Wahlheim, C. N., Smith, S. T., Garlitch, S. M., & Wiley, R. W.
   title: Interpolated retrieval retroactively increases recall and promotes cross-episode
     memory interdependence
-  venue: Learning & Memory, 30, 151-163
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_ed46d75293394488b8f57a4aa730c804.pdf
+  venue: Learning & Memory, 30(8), 151–163
+  doi: 10.1101/lm.053782.123
+  pdf: wahlheim-2023-interpolated-retrieval-retroactively-increases-recall.pdf
+  link:
   osf: https://osf.io/w2au6/
 
 - year: 2023
   authors: Imamoglu, A., Wahlheim, C. N., Belger, A., & Giovanello, K. S.
   title: Impaired mnemonic discrimination in children and adolescents at risk for schizophrenia
-  venue: Schizophrenia, 9:39
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_12c28e78ff9e46808c72cb36aae0c287.pdf
+  venue: Schizophrenia, 9(1), Article 39
+  doi: 10.1038/s41537-023-00366-9
+  pdf: imamoglu-2023-impaired-mnemonic-discrimination-in-children.pdf
+  link:
   osf: https://doi.org/10.17605/OSF.IO/CU95R
 
 - year: 2023
   authors: Wahlheim, C. N., Garlitch, S. M., Mohamed, R. M., & Weidler, B. J.
   title: Self-reported encoding quality promotes lure rejections and false alarms
-  venue: Learning & Memory, 30, 96-100
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_fb80c24af2eb448dbdee697fff335cf2.pdf
+  venue: Learning & Memory, 30(4), 96–100
+  doi: 10.1101/lm.053751.123
+  pdf: wahlheim-2023-self-reported-encoding-quality-promotes.pdf
+  link:
   osf: https://osf.io/v7cb4/
 
 - year: 2023
   authors: Hertel, P. T., Wahlheim, C. N., Price, W. A., Crusius, E. M., & Patino, C. L.
   title: Stuck in the past? Rumination-related memory integration
-  venue: Behaviour Research and Therapy, 163:104287
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_0307ddea0d674f22b77304795707513c.pdf
+  venue: Behaviour Research and Therapy, 163, Article 104287
+  doi: 10.1016/j.brat.2023.104287
+  pdf: hertel-2023-stuck-in-the-past-rumination.pdf
+  link:
   osf: https://osf.io/vyzuf/
 
 - year: 2023
   authors: Garlitch, S. M., Richmond, L. L., Ball, B. H., & Wahlheim, C. N.
   title: Adult age differences in subjective context retrieval in dual-list free recall
-  venue: Memory, 31, 218-233
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_d4dd2b82e5dd4b1e87af2af126b033f6.pdf
+  venue: Memory, 31(2), 218–233
+  doi: 10.1080/09658211.2022.2139846
+  pdf: garlitch-2023-adult-age-differences-in-subjective.pdf
+  link:
   osf: https://osf.io/8yazg
 
 - year: 2022
   authors: Kemp, P. L., Loaiza, V. M., & Wahlheim, C. N.
   title: Fake news reminders and veracity labels differentially benefit memory and belief
     accuracy for news headlines
-  venue: Scientific Reports, 12:21829
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_aff750f2e31a49de9592d9af93262a43.pdf
+  venue: Scientific Reports, 12(1), Article 21829
+  doi: 10.1038/s41598-022-25649-6
+  pdf: kemp-2022-fake-news-reminders-and-veracity.pdf
+  link:
   osf: https://osf.io/zg8yx/
 
 - year: 2022
   authors: Kemp, P. L., Alexander, T. A., & Wahlheim, C. N.
   title: 'Recalling fake news during real news corrections can impair or enhance memory updating:
     The role of recollection-based retrieval'
-  venue: 'Cognitive Research: Principles and Implications, 7:85'
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_7cdfd362dd064be888d264505e8a6c6b.pdf
+  venue: 'Cognitive Research: Principles and Implications, 7(1), Article 85'
+  doi: 10.1186/s41235-022-00434-1
+  pdf: kemp-2022-recalling-fake-news-during-real.pdf
+  link:
   osf: https://osf.io/xnvrj/
 
 - year: 2022
   authors: Wahlheim, C. N., Eisenberg, M. L., Stawarczyk, D., & Zacks, J. M.
   title: 'Understanding everyday events: Predictive-looking errors drive memory updating'
-  venue: Psychological Science, 33, 765-781
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_073c73bc088a465a85c82d9e575e0c00.pdf
+  venue: Psychological Science, 33(5), 765–781
+  doi: 10.1177/09567976211053596
+  pdf: wahlheim-2022-understanding-everyday-events-predictive-looking.pdf
+  link:
   osf: https://osf.io/w8skp/
 
 - year: 2022
@@ -243,55 +309,69 @@
     K. S., & Wahlheim, C. N.
   title: 'Episodic memory impairment in children and adolescents at risk for schizophrenia:
     A role for context processing'
-  venue: 'Schizophrenia Research: Cognition, 28, 100241'
-  link: https://www.uncgmaclab.com/_files/ugd/a1f942_030041d7b2884182b0aadd19cb4dc4de.pdf
+  venue: 'Schizophrenia Research: Cognition, 28, Article 100241'
+  doi: 10.1016/j.scog.2022.100241
+  pdf: imamoglu-2022-episodic-memory-impairment-in-children.pdf
+  link:
   osf: https://doi.org/10.17605/OSF.IO/D6B8M
 
 - year: 2022
   authors: Wahlheim, C. N., Christensen, A. P., Reagh, Z. M., & Cassidy, B. S.
   title: 'Intrinsic functional connectivity in the default mode network predicts mnemonic
     discrimination: A connectome-based modeling approach'
-  venue: Hippocampus, 32, 21-37
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_162effd62c1a4a27970a9d2ec2a9ed2e.pdf
+  venue: Hippocampus, 32(1), 21–37
+  doi: 10.1002/hipo.23393
+  pdf: wahlheim-2022-intrinsic-functional-connectivity-in-the.pdf
+  link:
   osf: https://osf.io/f6vg8/
   data: https://openneuro.org/datasets/ds003871/versions/1.0.2
 
 - year: 2021
   authors: Wahlheim, C. N., Garlitch, S. M., & Kemp, P. L.
   title: Context differentiation and remindings in episodic memory updating
-  venue: In K. D. Federmeier & L. Sahakyan (Eds.), Psychology of Learning and Motivation.
-    (Vol. 75, pp. 245-277). Academic Press
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_78e29d3e1f9f436c8dc5665d1cd32069.pdf
+  venue: In K. D. Federmeier & L. Sahakyan (Eds.), Psychology of Learning and Motivation (Vol.
+    75, pp. 245–277). Academic Press
+  doi: 10.1016/bs.plm.2021.06.001
+  pdf: wahlheim-2021-context-differentiation-and-remindings-in.pdf
+  link:
   osf:
 
 - year: 2021
   authors: Hermann, M. M., Wahlheim, C. N., Alexander, T. R., & Zacks, J. M.
   title: The role of prior-event retrieval in encoding changed event features
-  venue: Memory & Cognition, 49, 1387-1404
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_52b8155689ef4e26a348634a351b7b51.pdf
+  venue: Memory & Cognition, 49(7), 1387–1404
+  doi: 10.3758/s13421-021-01173-2
+  pdf: hermann-2021-the-role-of-prior-event.pdf
+  link:
   osf: https://osf.io/7y5uv/.
 
 - year: 2021
   authors: Garlitch, S. M., & Wahlheim, C. N.
   title: Directing attention to event changes improves memory updating for older adults
-  venue: Psychology & Aging, 36, 475-490
-  link: https://www.uncgmaclab.com/_files/ugd/2d33b5_4c72a67d4f7043f0b381d3cd3bfd69c1.pdf
+  venue: Psychology and Aging, 36(4), 475–490
+  doi: 10.1037/pag0000503
+  pdf: garlitch-2021-directing-attention-to-event-changes.pdf
+  link:
   osf: https://osf.io/ekvh6/
 
 - year: 2020
   authors: Stawarczyk, D., Wahlheim, C. N., Etzel, J. A., Snyder, A. Z., & Zacks, J. M.
   title: 'Aging and the encoding of changes in events: The role of neural activity pattern
     reinstatement'
-  venue: Proceedings of the National Academy of Sciences, 117, 29346-29353
-  link: https://www.uncgmaclab.com/_files/ugd/957461_6ae739a6ad894db284539d654a3b2ddb.pdf
+  venue: Proceedings of the National Academy of Sciences, 117(47), 29346–29353
+  doi: 10.1073/pnas.1918063117
+  pdf: stawarczyk-2020-aging-and-the-encoding-of.pdf
+  link:
   osf: https://osf.io/v3dqg/
 
 - year: 2020
   authors: Wahlheim, C. N., Alexander, T. R., & Peske, C. D.
   title: Reminders of everyday misinformation statements can enhance memory for and beliefs
     in corrections of those statements in the short-term
-  venue: Psychological Science, 31, 1325-1339
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_d45baca048334b0fb4149962f1d7e156.pdf
+  venue: Psychological Science, 31(10), 1325–1339
+  doi: 10.1177/0956797620952797
+  pdf: wahlheim-2020-reminders-of-everyday-misinformation-statements.pdf
+  link:
   osf: https://osf.io/89zmj/
 
 - year: 2020
@@ -299,179 +379,227 @@
     J. D., Wahlheim, C. N., Williams, T. M., Wideman, L., & Etnier, J. L.
   title: 'The effect of physical activity on cognition relative to APOE genotype (PAAD-2):
     study protocol for a phase II randomized control trial'
-  venue: BMC Neurology, 20:231
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_9d9da7a45ae049b28b215ce3e86e7227.pdf
+  venue: BMC Neurology, 20(1), Article 231
+  doi: 10.1186/s12883-020-01732-1
+  pdf: park-2020-the-effect-of-physical-activity.pdf
+  link:
   osf:
 
 - year: 2020
   authors: Garlitch, S. M., & Wahlheim, C. N.
   title: The role of reminding in retroactive effects of memory for older and younger adults
-  venue: Psychology & Aging, 35, 697-709
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_351c4122f5bc47aab60ee31c5771dfe9.pdf
+  venue: Psychology and Aging, 35(5), 697–709
+  doi: 10.1037/pag0000427
+  pdf: garlitch-2020-the-role-of-reminding-in.pdf
+  link:
   osf: https://osf.io/z78fc/
 
 - year: 2020
   authors: Garlitch, S. M., & Wahlheim, C. N.
   title: The role of attentional fluctuation during study in recollecting episodic changes
     at test
-  venue: Memory & Cognition, 48, 800-814
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_a16fb39502144b0598507213b89445af.pdf
+  venue: Memory & Cognition, 48(5), 800–814
+  doi: 10.3758/s13421-020-01018-4
+  pdf: garlitch-2020-the-role-of-attentional-fluctuation.pdf
+  link:
   osf: https://osf.io/56t9k/
   note: Awarded Best Article of the Year
 
 - year: 2020
   authors: Gouravajhala, R., Wahlheim, C. N., & McDaniel, M. A.
   title: Individual and age differences in block-by-block dynamics of category learning strategies
-  venue: Quarterly Journal of Experimental Psychology, 73, 578-593
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_9f9e64e44a9f4e4b8a180c95a6449adc.pdf
+  venue: Quarterly Journal of Experimental Psychology, 73(4), 578–593
+  doi: 10.1177/1747021819892584
+  pdf: gouravajhala-2020-individual-and-age-differences-in.pdf
+  link:
   osf: https://osf.io/ps87g/files/
 
 - year: 2020
   authors: Wahlheim, C. N., & Garlitch, S. M.
   title: Adult age differences in the use of temporal and semantic context in dual-list free
     recall
-  venue: Psychology & Aging, 35, 143-157
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_1a1c3c828cbf4a999c93d048d51f9780.pdf
+  venue: Psychology and Aging, 35(1), 143–157
+  doi: 10.1037/pag0000425
+  pdf: wahlheim-2020-adult-age-differences-in-the.pdf
+  link:
   osf: https://osf.io/qrn69/
 
 - year: 2019
   authors: Wahlheim, C. N., Alexander, T. R., & Kane, M. J.
   title: 'Interpolated retrieval effects on list isolation: Individual differences in working
     memory capacity'
-  venue: Memory & Cognition, 47, 619-642
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_350eff6bfca54947808c6389efffbc64.pdf
+  venue: Memory & Cognition, 47(4), 619–642
+  doi: 10.3758/s13421-019-00893-w
+  pdf: wahlheim-2019-interpolated-retrieval-effects-on-list.pdf
+  link:
   osf: https://osf.io/fys48/
 
 - year: 2019
   authors: Wahlheim, C. N., Smith, W. G., & Delaney, P. F.
   title: 'Reminders can enhance or impair episodic memory updating: A memory-for-change perspective'
-  venue: Memory, 27, 849-867
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_8676e53fc8894e61a06c633acb0eb225.pdf
+  venue: Memory, 27(6), 849–867
+  doi: 10.1080/09658211.2019.1582677
+  pdf: wahlheim-2019-reminders-can-enhance-or-impair.pdf
+  link:
   osf: https://osf.io/vceba/
 
 - year: 2019
   authors: Wahlheim, C. N., & Zacks, J. M.
-  title: Memory guides the processing of event changes in older and younger adults
-  venue: 'Journal of Experimental Psychology: General, 148, 30-50'
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_25560f62464649f1a92aa0e8a0c41212.pdf
+  title: Memory guides the processing of event changes for older and younger adults
+  venue: 'Journal of Experimental Psychology: General, 148(1), 30–50'
+  doi: 10.1037/xge0000458
+  pdf: wahlheim-2019-memory-guides-the-processing-of.pdf
+  link:
   osf: https://osf.io/t2qjk/
 
 - year: 2018
   authors: Wahlheim, C. N., & Zacks, J. M.
   title: Individual variation in memory and cognition
-  venue: Journal of Applied Research in Memory and Cognition, 7, 514-517
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_2c120ad4bedb4cd99de22180e6d9fb3a.pdf
+  venue: Journal of Applied Research in Memory and Cognition, 7(4), 514–517
+  doi: 10.1016/j.jarmac.2018.10.001
+  pdf: wahlheim-2018-individual-variation-in-memory-and.pdf
+  link:
   osf:
 
 - year: 2017
   authors: Wahlheim, C. N., Ball, B. H., & Richmond, L. L.
   title: Adult age differences in production and monitoring in dual-list free recall
-  venue: Psychology & Aging, 32, 338-353
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_1fc3ceb2d5bf4f5cbd83567966355552.pdf
+  venue: Psychology and Aging, 32(4), 338–353
+  doi: 10.1037/pag0000165
+  pdf: wahlheim-2017-adult-age-differences-in-production.pdf
+  link:
   osf:
 
 - year: 2017
   authors: Wahlheim, C. N., & DeSoto, K. A.
   title: Study preferences for exemplar variability in self-regulated category learning
-  venue: Memory, 25, 231-243
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_ad0f965758d547a39e5d6d996a9012b8.pdf
+  venue: Memory, 25(2), 231–243
+  doi: 10.1080/09658211.2016.1152378
+  pdf:
+  link:
   osf:
 
 - year: 2016
   authors: Wahlheim, C. N., Richmond, L. L., Huff, M. J., & Dobbins, I. G.
   title: 'Characterizing adult age differences in the initiation and organization of retrieval:
     A further investigation of retrieval dynamics in dual-list free recall'
-  venue: Psychology & Aging, 31, 786-797
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_d6c0b74e33544c86826763cde1d779bd.pdf
+  venue: Psychology and Aging, 31(7), 786–797
+  doi: 10.1037/pag0000128
+  pdf: wahlheim-2016-characterizing-adult-age-differences-in.pdf
+  link:
   osf:
 
 - year: 2016
   authors: Wahlheim, C. N., McDaniel, M. A., & Little, J. L.
   title: 'Category learning strategies in younger and older adults: Rule-abstraction and memorization'
-  venue: Psychology & Aging, 31, 346-357
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_508c879c3cc14fcdb60996a2a699c1ee.pdf
+  venue: Psychology and Aging, 31(4), 346–357
+  doi: 10.1037/pag0000083
+  pdf: wahlheim-2016-category-learning-strategies-in-younger.pdf
+  link:
   osf:
 
 - year: 2015
   authors: Wahlheim, C. N., & Huff, M. J.
   title: 'Age differences in the focus of retrieval: Evidence from dual-list free recall'
-  venue: Psychology & Aging, 30, 768-780
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_90645c9bde354a57b6f5393ce6e51bc9.pdf
+  venue: Psychology and Aging, 30(4), 768–780
+  doi: 10.1037/pag0000049
+  pdf:
+  link:
   osf:
 
 - year: 2015
   authors: Jacoby, L. L., Wahlheim, C. N., & Kelley, C.
   title: 'Memory consequences of looking back to notice change: Retroactive and proactive
     facilitation'
-  venue: 'Journal of Experimental Psychology: Learning, Memory, & Cognition, 41, 1282-1297'
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_a483a8eb330f4e6280453fea0dab69d6.pdf
+  venue: 'Journal of Experimental Psychology: Learning, Memory, and Cognition, 41(5), 1282–1297'
+  doi: 10.1037/xlm0000123
+  pdf:
+  link:
   osf:
 
 - year: 2015
   authors: Finley, J. R., Roediger, H. L., Hughes, A. D., Wahlheim, C. N., & Jacoby, L. L.
   title: Simultaneous versus sequential presentation in testing recognition memory for faces
-  venue: American Journal of Psychology, 128, 173-195
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_608952622c5d46658d970d79398235ff.pdf
+  venue: The American Journal of Psychology, 128(2), 173–195
+  doi: 10.5406/amerjpsyc.128.2.0173
+  pdf:
+  link:
   osf:
 
 - year: 2015
   authors: Wahlheim, C. N.
   title: Testing can counteract proactive interference by integrating competing information
-  venue: Memory & Cognition, 43, 27-38
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_bbfdee7dbd2f42319d0b6348a31e8d47.pdf
+  venue: Memory & Cognition, 43(1), 27–38
+  doi: 10.3758/s13421-014-0455-5
+  pdf:
+  link:
   osf:
 
 - year: 2014
   authors: Putnam, A. L., Wahlheim, C. N., & Jacoby, L. L.
   title: 'Memory for flip-flopping: Detection and recollection of political contradictions'
-  venue: Memory & Cognition, 42, 1198-1210
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_29f66754e3b74e3aba965d8c1acb5882.pdf
+  venue: Memory & Cognition, 42(7), 1198–1210
+  doi: 10.3758/s13421-014-0419-9
+  pdf:
+  link:
   osf:
 
 - year: 2014
   authors: Wahlheim, C. N.
   title: 'Proactive effects of memory in young and older adults: The role of change recollection'
-  venue: Memory & Cognition, 42, 950-964
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_2f1d2d56b11b47b9ab4d15555fb4b067.pdf
+  venue: Memory & Cognition, 42(6), 950–964
+  doi: 10.3758/s13421-014-0411-4
+  pdf:
+  link:
   osf:
 
 - year: 2014
   authors: Wahlheim, C. N., Maddox, G. B., & Jacoby, L. L.
   title: 'The role of reminding in the effects of spaced repetitions on cued recall: Sufficient
     but not necessary'
-  venue: 'Journal of Experimental Psychology: Learning, Memory, and Cognition, 40, 94-105'
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_19fab6ad10904a7494783a382349af89.pdf
+  venue: 'Journal of Experimental Psychology: Learning, Memory, and Cognition, 40(1), 94–105'
+  doi: 10.1037/a0034055
+  pdf:
+  link:
   osf:
 
 - year: 2013
   authors: Jacoby, L. L., & Wahlheim, C. N.
   title: 'On the importance of looking back: The role of recursive remindings in recency judgments
     and cued recall'
-  venue: Memory & Cognition, 41, 625-637
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_4a1d2a4000694fa59898c20a3b7b107a.pdf
+  venue: Memory & Cognition, 41(5), 625–637
+  doi: 10.3758/s13421-013-0298-5
+  pdf:
+  link:
   osf:
 
 - year: 2013
   authors: Jacoby, L. L., Wahlheim, C. N., & Yonelinas, A. P.
   title: The role of detection and recollection of change in list discrimination
-  venue: Memory & Cognition, 41, 638-649
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_2cf1c4f7b2b5406d80e6d2f0d5424753.pdf
+  venue: Memory & Cognition, 41(5), 638–649
+  doi: 10.3758/s13421-013-0313-x
+  pdf:
+  link:
   osf:
 
 - year: 2013
   authors: Tauber, S. K., Dunlosky, J., Rawson, K. A., Wahlheim, C. N., & Jacoby, L. L.
   title: 'Self-regulated learning of a natural category: Do people interleave or block exemplars
     during study?'
-  venue: Psychonomic Bulletin & Review, 20, 356-363
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_406d4d6003594c0982405c992a3f5a0e.pdf
+  venue: Psychonomic Bulletin & Review, 20(2), 356–363
+  doi: 10.3758/s13423-012-0319-6
+  pdf:
+  link:
   osf: https://osf.io/3zpgm/
 
 - year: 2013
   authors: Wahlheim, C. N., & Jacoby, L. L.
   title: 'Remembering change: The critical role of recursive remindings in proactive effects
     of memory'
-  venue: Memory & Cognition, 41, 1-15
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_560e3c4174f94e4385b3a03d75dff43f.pdf
+  venue: Memory & Cognition, 41(1), 1–15
+  doi: 10.3758/s13421-012-0246-9
+  pdf:
+  link:
   osf:
   note: Awarded Best Article of the Year
 
@@ -479,45 +607,57 @@
   authors: Wahlheim, C. N., Finn, B., & Jacoby, L. L.
   title: 'Metacognitive judgments of repetition and variability effects in natural concept
     learning: Evidence for variability neglect'
-  venue: Memory & Cognition, 40, 703-716
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_e70add3d8227468883bced065dae3df5.pdf
+  venue: Memory & Cognition, 40(5), 703–716
+  doi: 10.3758/s13421-011-0180-2
+  pdf:
+  link:
   osf:
 
 - year: 2011
   authors: Wahlheim, C. N.
   title: 'Predicting memory performance under conditions of proactive interference: Immediate
     and delayed judgments of learning'
-  venue: Memory & Cognition, 39, 827-838
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_21aa12ded5a343c8a1131481916dba88.pdf
+  venue: Memory & Cognition, 39(5), 827–838
+  doi: 10.3758/s13421-010-0065-9
+  pdf:
+  link:
   osf:
 
 - year: 2011
   authors: Wahlheim, C. N., Dunlosky, J., & Jacoby, L. L.
   title: 'Spacing enhances the learning of natural concepts: An investigation of mechanisms,
     metacognition, and aging'
-  venue: Memory & Cognition, 39, 750-763
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_5eb93707d5584d8eb43b616430c4f5cd.pdf
+  venue: Memory & Cognition, 39(5), 750–763
+  doi: 10.3758/s13421-010-0063-y
+  pdf:
+  link:
   osf:
 
 - year: 2011
   authors: Wahlheim, C. N., & Jacoby, L. L.
   title: 'Experience with proactive interference diminishes its effects: Mechanisms of change'
-  venue: Memory & Cognition, 39, 185-195
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_a42b713e5e0f422289ad8ba45fb43714.pdf
+  venue: Memory & Cognition, 39(2), 185–195
+  doi: 10.3758/s13421-010-0017-4
+  pdf:
+  link:
   osf:
 
 - year: 2010
   authors: Jacoby, L. L., Wahlheim, C. N., & Coane, J. H.
   title: 'Test-enhanced learning of natural concepts: Effects on recognition memory, classification,
     and metacognition'
-  venue: 'Journal of Experimental Psychology: Learning, Memory, and Cognition, 36, 1441-1451'
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_dc4509deb25b413cb7f3f2333180755b.pdf
+  venue: 'Journal of Experimental Psychology: Learning, Memory, and Cognition, 36(6), 1441–1451'
+  doi: 10.1037/a0020636
+  pdf:
+  link:
   osf:
 
 - year: 2010
   authors: Jacoby, L. L., Wahlheim, C. N., Rhodes, M. G., Daniels, K. A., & Rogers, C. S.
   title: 'Learning to diminish the effects of proactive interference: Reducing false memory
     for young and older adults'
-  venue: Memory & Cognition, 38, 819-828
-  link: https://www.uncgmaclab.com/_files/ugd/1c6479_a560d9bcabfc47e3aa81d9fd6e0b0269.pdf
+  venue: Memory & Cognition, 38(6), 820–829
+  doi: 10.3758/mc.38.6.820
+  pdf:
+  link:
   osf:

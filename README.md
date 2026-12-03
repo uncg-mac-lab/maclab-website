@@ -19,7 +19,9 @@ icon, then "Commit changes"). The live site updates about a minute later.
 | Colors and layout | `assets/css/style.css` |
 
 Content was imported from the previous Wix site (uncgmaclab.com) on
-December 2, 2026.
+December 2, 2026, and publication details were checked against Crossref.
+`PUBLICATIONS-CHECKLIST.md` (not part of the website) lists the publications
+that still need a final PDF.
 
 ## Turning on GitHub Pages (one time)
 
