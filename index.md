@@ -9,15 +9,14 @@ show_title: false
   <p class="hero-affiliation">{{ site.department }}, {{ site.university }}</p>
 </section>
 
-## About the lab
-
-Replace this paragraph with a short introduction to the lab: the questions you
-study, the methods you use, and why it matters. Two or three sentences is
-plenty here; the Research page has room for more detail.
+The Memory and Cognition (MAC) Lab at UNC Greensboro studies how people update
+memory when the world changes, how they tell apart similar experiences, and how
+memory and cognitive control differ across people and with age. We also apply
+this work to correcting misinformation.
 
 <p class="button-row">
   <a class="button" href="{{ '/research/' | relative_url }}">Our research</a>
-  <a class="button button-secondary" href="{{ '/join/' | relative_url }}">Join or participate</a>
+  <a class="button button-secondary" href="{{ '/join/' | relative_url }}">Join us</a>
 </p>
 
 {% include news.html limit=5 %}

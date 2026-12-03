@@ -6,7 +6,7 @@ permalink: /people/
 # under the heading whose key matches their "group".
 groups:
   - key: pi
-    heading: Principal Investigator
+    heading: Director
   - key: postdoc
     heading: Postdoctoral Researchers
   - key: grad
@@ -16,14 +16,14 @@ groups:
   - key: undergrad
     heading: Undergraduate Research Assistants
   - key: alumni
-    heading: Alumni
+    heading: Graduate Student Alumni
 ---
 
 {% for g in page.groups %}
   {% assign members = site.data.people | where: "group", g.key %}
   {% if members.size > 0 %}
   <h2>{{ g.heading }}</h2>
-  <div class="people-grid">
+  <div class="people-grid{% if g.key == 'pi' %} people-grid-wide{% endif %}">
     {% for person in members %}
       {% include person.html person=person %}
     {% endfor %}

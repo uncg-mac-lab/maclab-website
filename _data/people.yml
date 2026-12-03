@@ -1,38 +1,209 @@
-# Lab members. To add someone, copy a block (from "- name:" down) and edit it.
+# Lab members, in the order they appear on the People page.
+# To add someone, copy a block (from "- name:" down) and edit it.
 #
 #   group: pi, postdoc, grad, undergrad, staff or alumni (controls the heading
 #          they appear under on the People page)
-#   photo: a file name in assets/img/people/, e.g. smith.jpg (square, about
-#          400x400 px). Leave blank to show initials instead.
-#   email and bio are optional.
+#   photo: a file name in assets/img/people/, e.g. smith.jpg (portrait, about
+#          400 px wide). Leave blank to show initials instead.
+#   email, bio and links are optional.
 
-- name: Firstname Lastname
-  role: Principal Investigator
+- name: Chris Wahlheim
+  role: Director; Associate Professor of Psychology
   group: pi
   photo:
-  email: "[email]@uncg.edu"
-  bio: >-
-    Replace with a short bio: research interests, background, and anything
-    else you want visitors to know.
+  email: cnwahlhe@uncg.edu
+  bio: Dr. Wahlheim is a first generation college graduate who earned an A. A. degree at Black
+    Hawk College, and B.S. and M.S. degrees at Illinois State University. He completed his
+    Ph.D. training and two Postdoctoral Fellowships at Washington University in St. Louis.
+    He is an Associate Professor of Psychology, an Associate Editor at the journal Memory
+    & Cognition, member of the Memory Disorders Research Society, and the director of the
+    Memory and Cognition Lab at UNC Greensboro. His research interests are in memory, misinformation,
+    beliefs, and cognitive aging. He is pursuing projects in all of these areas and would
+    be delighted to talk with bright motivated students about research opportunities in his
+    lab.
+  links:
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=QX1pw9kAAAAJ&hl=en
 
-- name: Grad Student
+- name: Samuel Cox
   role: PhD student
   group: grad
   photo:
   email:
-  bio: >-
-    Replace with a one- or two-sentence bio.
+  bio: Samuel is a third-year PhD student who is excited to begin working in the Memory and
+    Cognition Lab at UNC Greensboro. He received his B.A. in Cognitive and Behavioral Science
+    with a minor in Philosophy from Washington and Lee University in Lexington, Virginia.
+    His interests include the link between sustained attention and subsequent memory performance,
+    memory deficits associated with various mental disorders, as well as the relationships
+    between self-reported, behavioral, and physiological measures of cognition. If Samuel
+    finds himself needing a brief break from science, he's likely fishing, playing his guitar,
+    or rock climbing.
 
-- name: Undergrad Assistant
+- name: Amanda Kane
+  role: Master's student
+  group: grad
+  photo:
+  email:
+  bio: 'Amanda is a first-year master’s student in the Memory and Cognition Lab and is excited
+    to begin her studies at UNCG. She earned her B.S. in Experimental Psychology, with a minor
+    in Child Advocacy Studies, in May 2026 from the University of South Carolina Upstate in
+    Spartanburg, South Carolina. Her research interests include memory for misinformation
+    corrections in the media. Specifically, her current research investigates how memory for
+    the source of a correction affects whether belief change persists over time. In her free
+    time, Amanda enjoys hiking, backpacking, and spending time with her partner and her four
+    reptiles: Spike, Shelly, Fred, and Geoff.'
+
+- name: Bayley Wellons
+  role: PhD student
+  group: grad
+  photo:
+  email:
+  bio: Bayley is a third-year PhD student in the Memory and Cognition Lab. She completed her
+    B.A. in psychology and minor in computer science at UNCG and is excited to continue her
+    studies. She is interested in individual differences in memory and attention and using
+    eye tracking to study these processes. In her free time, Bayley enjoys playing video games
+    and watching her favorite shows.
+
+- name: Hansika Alampally
   role: Undergraduate research assistant
   group: undergrad
   photo:
   email:
-  bio:
+  bio: Hansika is a freshman at UNC Greensboro majoring in Biology with a Human Body concentration
+    and minoring in Chemistry. She graduated from Reagan High School in 2026 and is a pre‑med
+    student with a strong interest in neuroscience inspired by her brother’s experience with
+    epilepsy. She is excited to begin eye‑tracking research in the Memory and Cognition Lab.
+    Hansika volunteers at Novant Health Hospital in the neurology, orthopedics, and cardiology
+    departments. In her free time, she enjoys playing badminton and exploring how physical
+    and cognitive health connect.
 
-- name: Former Member
-  role: "PhD 2025, now at [Institution]"
+- name: Mallalai Battle
+  role: Undergraduate research assistant
+  group: undergrad
+  photo:
+  email:
+  bio: Mallalai is a junior at UNC Greensboro, pursuing a Bachelor of Science in Psychology
+    on the pre-med track, with minors in Philosophy and Chemistry. After graduation, she hopes
+    to pursue a medical degree and continue her journey toward a career in medicine. In her
+    free time, Mallalai enjoys reading, listening to music, and practicing yoga.
+
+- name: Safa Choudry
+  role: Post-baccalaureate research assistant
+  group: undergrad
+  photo:
+  email:
+  bio: Safa is a post-bacc with a B.S. in psychology. She is interested in clinical and cognitive
+    psychology and plans to conduct research in both fields in the future. In her free time,
+    she enjoys painting, practicing Arabic calligraphy, reading fantasy books, and writing
+    short stories.
+
+- name: Jolianny Corcino Martinez
+  role: Undergraduate research assistant
+  group: undergrad
+  photo:
+  email:
+  bio: Jolianny is a senior at UNC Greensboro majoring in Psychology and Information Science,
+    with concentrations in Organizational and Community Informatics and Information Analytics,
+    and a minor in Sociology. She is interested in learning more about memory, cognition,
+    and how technology and data can be used to better understand human behavior. She joined
+    the Memory and Cognition Lab to gain hands-on research experience and learn more about
+    how research is conducted. After graduating, she hopes to continue pursue a career that
+    combines psychology and technology. In her free time, she enjoys traveling, trying new
+    foods, working on programming projects, and spending time with my pet parrots, Maui and
+    Kiwi.
+
+- name: Faith Maksoud
+  role: Post-baccalaureate research assistant
+  group: undergrad
+  photo:
+  email:
+  bio: Faith is a post-baccalaureate student in the Memory and Cognition Lab. She graduated
+    from UNC Chapel Hill with B.S. in neuroscience and B.A. in mathematics with a minor in
+    chemistry. She is interested in all aspects of the brain and hopes to learn more about
+    how the brain operates within different social dynamics. In her free time, she enjoys
+    crocheting, watching tv, and hanging with her cats.
+
+- name: Nakierra Reid
+  role: Undergraduate research assistant
+  group: undergrad
+  photo:
+  email:
+  bio: Nakierra is a junior at UNCG pursuing a B.S in psychology with a minor in sociology.
+    She is interested in forensics and cognitive psychology and hopes to gain more knowledge
+    in cognitive as well as memory studies. She plans to further her education by obtaining
+    a PsyD in forensic psychology. In her free time, she enjoys going to the gym, nature walks,
+    and spending time with friends and family.
+
+- name: Serina Serrano
+  role: Undergraduate research assistant
+  group: undergrad
+  photo:
+  email:
+  bio: Serina Serrano is a senior in the Memory and Cognition Lab. While working towards her
+    B.S in psychology and a minor in sociology, she looks forward to expanding her knowledge
+    in the different areas of psychology. She is interested in clinical, cognitive, and forensic
+    psychology and has high hopes to learn more about each one before deciding on what she
+    will pursue in graduate school. In her free time, she enjoys drawing, playing video games
+    with friends, and spending time with those she cherishes the most.
+
+- name: Julia Vanella
+  role: Undergraduate research assistant
+  group: undergrad
+  photo:
+  email:
+  bio: Julia is a freshman at UNC Greensboro pursuing a Bachelor of Science in Nursing. Long-term
+    Julia hopes to go on to graduate school to become a Family Nurse Practitioner. Julia is
+    excited to be a part of the Memory and Cognition Lab and looks forward to gaining hands
+    on research experience. She is particularly interested in Alzheimer's disease research
+    and hopes to learn more about factors that contribute to cognitive decline. In her free
+    time Julia loves reading, baking, spending time with friends, and singing.
+
+- name: Paige Kemp
+  role: PhD 2024
   group: alumni
   photo:
   email:
-  bio:
+  bio: Paige earned her PhD in 2024. She is currently a Data Analyst at the Baltic Exchange,
+    a key player in the international freight shipping industry, based in London. In this
+    role, she develops indices and benchmarks that are essential for global maritime trading
+    and decision-making.
+
+- name: Jong Won Lee
+  role: Master's 2021
+  group: alumni
+  photo:
+  email:
+  bio: Jong Won earned his Master's degree in 2021. He is currently a PhD student in the Biostatistics
+    department at Medical College of Wisconsin.
+
+- name: Sydney Garlitch
+  role: PhD 2022
+  group: alumni
+  photo:
+  email:
+  bio: Sydney earned her PhD in 2022. She is currently an Affiliate Professor in the Psychology
+    Department at Grand Valley State University.
+
+- name: Aaron Goldman
+  role: Master's 2026
+  group: alumni
+  photo:
+  email:
+  bio: Aaron earned his Master's degree in 2026. He is currently a PhD student in political
+    science at Stony Brook University.
+
+- name: Sydney Smith
+  role: Master's 2021
+  group: alumni
+  photo:
+  email:
+  bio: Sydney earned her Master's degree in 2021. She is currently a brand strategist and
+    social listening expert at CR legal team.
+
+- name: Tim Alexander
+  role: Master's 2019
+  group: alumni
+  photo:
+  email:
+  bio: Tim earned his Master's degree in 2019. He is currently a freelance data analyst and
+    voiceover talent in Los Angeles, CA.

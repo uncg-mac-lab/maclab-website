@@ -9,5 +9,10 @@
   <h3>{{ p.name }}</h3>
   {% if p.role %}<p class="person-role">{{ p.role }}</p>{% endif %}
   {% if p.bio %}<p class="person-bio">{{ p.bio }}</p>{% endif %}
-  {% if p.email %}<p class="person-email"><a href="mailto:{{ p.email }}">{{ p.email }}</a></p>{% endif %}
+  {% if p.email or p.links %}
+  <p class="person-links">
+    {% if p.email %}<a href="mailto:{{ p.email }}">{{ p.email }}</a>{% endif %}
+    {% for link in p.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
+  </p>
+  {% endif %}
 </article>

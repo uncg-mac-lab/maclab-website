@@ -1,32 +1,36 @@
 # Site settings. After changing this file, the live site updates on the next push.
 
-title: MAC Lab
-tagline: "[One-line description of what the lab studies]"
+title: Memory and Cognition Lab
+tagline: Research on memory, misinformation, beliefs, and cognitive aging
 description: >-
-  The MAC Lab at the University of North Carolina at Greensboro.
+  The Memory and Cognition (MAC) Lab at the University of North Carolina at
+  Greensboro studies memory, misinformation, beliefs, and cognitive aging.
 university: University of North Carolina at Greensboro
-department: "[Department name]"
-email: "[lab-email]@uncg.edu"
+department: Department of Psychology
+email: cnwahlhe@uncg.edu
 
-# Where the site is served. If the repository is renamed to
-# uncg-mac-lab.github.io, set baseurl to "" (empty).
+# Where the site is served. When the uncgmaclab.com domain is moved here,
+# set url to "https://www.uncgmaclab.com" and baseurl to "" (empty).
 url: "https://uncg-mac-lab.github.io"
 baseurl: "/maclab-website"
 
 # Top navigation, in order.
 nav:
-  - title: People
-    url: /people/
   - title: Research
     url: /research/
+  - title: People
+    url: /people/
+  - title: News
+    url: /news/
   - title: Publications
     url: /publications/
-  - title: Join
+  - title: Join Us
     url: /join/
-  - title: Contact
-    url: /contact/
 
 markdown: kramdown
+
+plugins:
+  - jekyll-redirect-from
 
 exclude:
   - README.md

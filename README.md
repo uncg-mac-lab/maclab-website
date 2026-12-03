@@ -13,12 +13,13 @@ icon, then "Commit changes"). The live site updates about a minute later.
 | Lab name, tagline, department, email, menu | `_config.yml` |
 | Lab members | `_data/people.yml` (photos go in `assets/img/people/`) |
 | Publications | `_data/publications.yml` (PDFs go in `assets/pdf/`) |
-| News on the home page | `_data/news.yml` |
+| News (home page shows the newest 5) | `_data/news.yml`, newest at the top |
 | Home page intro | `index.md` |
-| Research, Join, Contact pages | `research.md`, `join.md`, `contact.md` |
+| Research, Join Us pages | `research.md`, `join.md` |
 | Colors and layout | `assets/css/style.css` |
 
-Text in `[square brackets]` is placeholder content to replace.
+Content was imported from the previous Wix site (uncgmaclab.com) on
+December 2, 2026.
 
 ## Turning on GitHub Pages (one time)
 

@@ -1,22 +1,28 @@
 ---
 layout: default
-title: Join the Lab
+title: Join Us
 permalink: /join/
+redirect_from:
+  - /contact-us/
 ---
 
-## Prospective graduate students
+## Research assistantships
 
-Describe whether you are accepting students this cycle, which program they
-apply through, and what to include when emailing the lab.
+To inquire about research assistantships in the lab, email
+[{{ site.email }}](mailto:{{ site.email }}).
 
-## Undergraduate research assistants
+## Graduate students
 
-Describe what research assistants do in the lab, the expected time
-commitment, whether course credit is available, and how to apply.
+Dr. Wahlheim is pursuing projects on memory, misinformation, beliefs, and
+cognitive aging, and would be delighted to talk with bright, motivated students
+about research opportunities in the lab. See the [Research]({{ '/research/' | relative_url }})
+page for current projects.
 
-## Participate in a study
+## Contact
 
-Describe who can take part in studies, what participation involves, and how
-to sign up (for example, a link to the university's study sign-up system).
+Memory and Cognition Lab  
+{{ site.department }}  
+{{ site.university }}  
+Greensboro, NC
 
-Questions? Email [{{ site.email }}](mailto:{{ site.email }}).
+Email: [{{ site.email }}](mailto:{{ site.email }})

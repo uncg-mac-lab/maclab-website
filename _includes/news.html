@@ -1,12 +1,13 @@
 <section class="news" aria-labelledby="news-heading">
-  <h2 id="news-heading">News</h2>
+  <h2 id="news-heading">Latest news</h2>
   <ul class="news-list">
-    {% assign items = site.data.news | sort: "date" | reverse %}
-    {% for item in items limit: include.limit %}
+    {% for item in site.data.news limit: include.limit %}
+    {% assign anchor = item.title | append: " " | append: item.date | slugify %}
     <li>
-      <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%b %-d, %Y" }}</time>
-      <span>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+      <span class="news-date">{{ item.date }}</span>
+      <a href="{{ '/news/' | relative_url }}#{{ anchor }}">{{ item.title }}</a>
     </li>
     {% endfor %}
   </ul>
+  <p><a href="{{ '/news/' | relative_url }}">All news &rarr;</a></p>
 </section>
