@@ -1,5 +1,5 @@
 <section class="news" aria-labelledby="news-heading">
-  <h2 id="news-heading">Latest news</h2>
+  <h2 id="news-heading" class="section-heading">Latest news</h2>
   <ul class="news-list">
     {% for item in site.data.news limit: include.limit %}
     {% assign anchor = item.title | append: " " | append: item.date | slugify %}
@@ -9,5 +9,5 @@
     </li>
     {% endfor %}
   </ul>
-  <p><a href="{{ '/news/' | relative_url }}">All news &rarr;</a></p>
+  <p class="more-link"><a href="{{ '/news/' | relative_url }}">All news &rarr;</a></p>
 </section>

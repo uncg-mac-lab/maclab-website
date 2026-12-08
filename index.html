@@ -1,0 +1,116 @@
+---
+layout: default
+full_width: true
+# Home page text. Edit the wording here; the layout is below.
+intro: >-
+  The Memory and Cognition (MAC) Lab at UNC Greensboro studies how people update
+  memory when the world changes, how they tell apart similar experiences, and how
+  memory and cognitive control differ across people and with age. We also apply
+  this work to correcting misinformation.
+scene_caption: >-
+  The same kitchen on two mornings. We study how people notice and remember what
+  changes from one experience to the next.
+# Screen readers announce this in place of the two drawings.
+scene_description: >-
+  Two drawings of the same kitchen counter on consecutive days. On day 2 the mug
+  has moved from beside the coffee maker to the cutting board, and the bowl holds
+  lemons instead of apples.
+# The three research areas shown on the home page. Each link goes to that
+# section of the Research page.
+areas:
+  - title: Updating Memory and Remembering Changes
+    text: >-
+      How noticing and later remembering changes helps people update memory, and
+      how reminders of false claims can make corrections of misinformation more
+      effective.
+    link: /research/#updating-memory-and-remembering-changes
+  - title: Mnemonic Discrimination
+    text: >-
+      How people tell current experiences apart from memories of similar events,
+      how this ability differs with age, and whether exercise can improve it.
+    link: /research/#mnemonic-discrimination
+  - title: Individual and Age Differences in Memory and Control
+    text: >-
+      How working memory, sustained attention, and age relate to the ways people
+      search memory and resist interference from competing memories.
+    link: /research/#individual-and-age-differences-in-memory-and-control
+---
+{% assign director = site.data.people | where: "group", "pi" | first %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <h1>{{ site.title }}</h1>
+      <p class="hero-intro">{{ page.intro }}</p>
+      {% if director %}
+      <p class="hero-director">Directed by <a href="{{ '/people/' | relative_url }}">{{ director.name }}</a>, {{ director.role | split: "; " | last }}</p>
+      {% endif %}
+      <p class="button-row">
+        <a class="button" href="{{ '/research/' | relative_url }}">Our research</a>
+        <a class="button button-secondary" href="{{ '/join/' | relative_url }}">Join the lab</a>
+      </p>
+    </div>
+    <figure class="scene">
+      <div class="scene-panels" role="img" aria-label="{{ page.scene_description | strip }}">
+        <div class="scene-panel">
+          <img src="{{ '/assets/img/scenes/kitchen-day1.svg' | relative_url }}" alt="" width="400" height="300">
+          <span class="scene-label" aria-hidden="true">Day 1</span>
+        </div>
+        <div class="scene-panel">
+          <img src="{{ '/assets/img/scenes/kitchen-day2.svg' | relative_url }}" alt="" width="400" height="300">
+          <span class="scene-label" aria-hidden="true">Day 2</span>
+        </div>
+      </div>
+      <figcaption>{{ page.scene_caption }}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="areas-heading">
+  <div class="container">
+    <h2 id="areas-heading" class="section-heading">Research</h2>
+    <div class="areas-grid">
+      {% for area in page.areas %}
+      <a class="area-card" href="{{ area.link | relative_url }}">
+        <h3>{{ area.title }}</h3>
+        <p>{{ area.text }}</p>
+        <span class="area-more" aria-hidden="true">Read more &rarr;</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="container home-columns">
+  <div>
+    {% include news.html limit=5 %}
+  </div>
+  <div class="recent-pubs" aria-labelledby="pubs-heading">
+    <h2 id="pubs-heading" class="section-heading">Recent publications</h2>
+    <ul class="pub-mini">
+      {% for pub in site.data.publications limit: 3 %}
+      {% if pub.pdf %}
+        {% assign title_url = pub.pdf | prepend: '/assets/pdf/' | relative_url %}
+      {% elsif pub.doi %}
+        {% assign title_url = pub.doi | prepend: 'https://doi.org/' %}
+      {% else %}
+        {% assign title_url = pub.link %}
+      {% endif %}
+      <li>
+        {% if title_url %}<a class="pub-mini-title" href="{{ title_url }}">{{ pub.title }}</a>{% else %}<span class="pub-mini-title">{{ pub.title }}</span>{% endif %}
+        <span class="pub-mini-meta">{{ pub.authors }} ({{ pub.year }}). <em>{{ pub.venue | split: "." | first }}</em></span>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="more-link"><a href="{{ '/publications/' | relative_url }}">All publications &rarr;</a></p>
+  </div>
+</section>
+
+<section class="join-banner" aria-labelledby="join-heading">
+  <div class="container join-inner">
+    <div>
+      <h2 id="join-heading">Join the lab</h2>
+      <p>We welcome inquiries from prospective graduate students and from undergraduates interested in research assistantships.</p>
+    </div>
+    <a class="button button-dark" href="{{ '/join/' | relative_url }}">How to get involved</a>
+  </div>
+</section>

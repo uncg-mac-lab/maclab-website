@@ -1,9 +1,25 @@
 <footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-name">{{ site.title }}</p>
+      <p>{{ site.department }}<br>
+      {{ site.university }}<br>
+      Greensboro, NC</p>
+    </div>
+    <div>
+      <p class="footer-heading">Contact</p>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    </div>
+    <div>
+      <p class="footer-heading">Explore</p>
+      <ul class="footer-links">
+        {% for item in site.nav %}
+        <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
   <div class="container">
-    <p><strong>{{ site.title }}</strong><br>
-    {{ site.department }}<br>
-    {{ site.university }}</p>
-    <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-    <p class="copyright">&copy; {{ 'now' | date: '%Y' }} {{ site.title }}</p>
+    <p class="copyright">&copy; {{ 'now' | date: '%Y' }} {{ site.title }}, {{ site.university }}</p>
   </div>
 </footer>

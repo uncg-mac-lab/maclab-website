@@ -1,6 +1,9 @@
 <header class="site-header">
   <div class="container header-inner">
-    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand-name">{{ site.title }}</span>
+      <span class="brand-sub">{{ site.department }} &middot; UNC Greensboro</span>
+    </a>
     <nav aria-label="Main">
       <ul>
         {% for item in site.nav %}

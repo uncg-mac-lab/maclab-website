@@ -14,7 +14,8 @@ icon, then "Commit changes"). The live site updates about a minute later.
 | Lab members | `_data/people.yml` (photos go in `assets/img/people/`) |
 | Publications | `_data/publications.yml` (PDFs go in `assets/pdf/`) |
 | News (home page shows the newest 5) | `_data/news.yml`, newest at the top |
-| Home page intro | `index.md` |
+| Home page text (intro, research blurbs, picture caption) | the top of `index.html` |
+| Home page drawings | `assets/img/scenes/` (two SVG files) |
 | Research, Join Us pages | `research.md`, `join.md` |
 | Colors and layout | `assets/css/style.css` |
 

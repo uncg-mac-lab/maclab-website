@@ -1,5 +1,6 @@
 ---
 layout: default
+prose: true  # keeps lines of text to a comfortable reading width
 title: Research
 permalink: /research/
 ---
