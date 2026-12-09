@@ -2,8 +2,8 @@
 layout: default
 title: People
 permalink: /people/
-# Headings on this page, in order. Each person in _data/people.yml appears
-# under the heading whose key matches their "group".
+# Headings for current lab members, in order. Each person in _data/people.yml
+# appears under the heading whose key matches their "group".
 groups:
   - key: pi
     heading: Director
@@ -15,8 +15,17 @@ groups:
     heading: Staff
   - key: undergrad
     heading: Undergraduate Research Assistants
-  - key: alumni
-    heading: Graduate Student Alumni
+# Graduate student alumni come from _data/alumni.yml and are listed as text
+# under these headings, in this order.
+alumni_lists:
+  - key: phd
+    heading: Doctoral
+    degree: Ph.D.
+    work: Dissertation
+  - key: masters
+    heading: Master's
+    degree: M.A.
+    work: Thesis
 ---
 
 {% for g in page.groups %}
@@ -30,3 +39,21 @@ groups:
   </div>
   {% endif %}
 {% endfor %}
+
+{% if site.data.alumni.size > 0 %}
+<h2 id="alumni">Graduate Student Alumni</h2>
+{% for list in page.alumni_lists %}
+  {% assign grads = site.data.alumni | where: "degree", list.key %}
+  {% if grads.size > 0 %}
+  <h3 class="alumni-heading">{{ list.heading }}</h3>
+  <ul class="alumni-list">
+    {% for a in grads %}
+    <li>
+      <p class="alumni-name"><strong>{{ a.name }}</strong>, {{ list.degree }}, {{ a.year }}</p>
+      <p class="alumni-work">{{ list.work }}: {% if a.url %}<a href="{{ a.url }}"><cite>{{ a.title }}</cite></a>{% else %}<cite>{{ a.title }}</cite>{% endif %}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+{% endfor %}
+{% endif %}

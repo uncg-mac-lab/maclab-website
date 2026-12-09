@@ -1,11 +1,15 @@
 # Lab members, in the order they appear on the People page.
 # To add someone, copy a block (from "- name:" down) and edit it.
 #
-#   group: pi, postdoc, grad, undergrad, staff or alumni (controls the heading
-#          they appear under on the People page)
+#   group: pi, postdoc, grad, undergrad or staff (controls the heading they
+#          appear under on the People page)
 #   photo: a file name in assets/img/people/, e.g. smith.jpg (portrait, about
 #          400 px wide). Leave blank to show initials instead.
 #   email, bio and links are optional.
+#
+# Graduate students who have finished are listed separately, as text, in
+# _data/alumni.yml: when a student graduates, remove their block here and add
+# them there.
 
 - name: Chris Wahlheim
   role: Director; Associate Professor of Psychology
@@ -157,54 +161,3 @@
     on research experience. She is particularly interested in Alzheimer's disease research
     and hopes to learn more about factors that contribute to cognitive decline. In her free
     time Julia loves reading, baking, spending time with friends, and singing.
-
-# Graduate student alumni, most recent graduation first.
-- name: Aaron Goldman
-  role: Master's 2026
-  group: alumni
-  photo: aaron-goldman.jpg
-  email:
-  bio: Aaron earned his Master's degree in 2026. He is currently a PhD student in political
-    science at Stony Brook University.
-
-- name: Paige Kemp
-  role: PhD 2024
-  group: alumni
-  photo: paige-kemp.jpg
-  email:
-  bio: Paige earned her PhD in 2024. She is currently a Data Analyst at the Baltic Exchange,
-    a key player in the international freight shipping industry, based in London. In this
-    role, she develops indices and benchmarks that are essential for global maritime trading
-    and decision-making.
-
-- name: Sydney Garlitch
-  role: PhD 2022
-  group: alumni
-  photo: sydney-garlitch.jpg
-  email:
-  bio: Sydney earned her PhD in 2022. She is currently an Affiliate Professor in the Psychology
-    Department at Grand Valley State University.
-
-- name: Jong Won Lee
-  role: Master's 2021
-  group: alumni
-  photo: jong-won-lee.jpg
-  email:
-  bio: Jong Won earned his Master's degree in 2021. He is currently a PhD student in the Biostatistics
-    department at Medical College of Wisconsin.
-
-- name: Sydney Smith
-  role: Master's 2021
-  group: alumni
-  photo: sydney-smith.jpg
-  email:
-  bio: Sydney earned her Master's degree in 2021. She is currently a brand strategist and
-    social listening expert at CR legal team.
-
-- name: Tim Alexander
-  role: Master's 2019
-  group: alumni
-  photo: tim-alexander.jpg
-  email:
-  bio: Tim earned his Master's degree in 2019. He is currently a freelance data analyst and
-    voiceover talent in Los Angeles, CA.

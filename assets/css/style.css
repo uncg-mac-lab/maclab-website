@@ -841,6 +841,39 @@ img {
   gap: 0.25rem 1.25rem;
 }
 
+/* Graduate student alumni: a plain text list (name, degree, year, and the
+   linked thesis or dissertation title), with no photos. */
+.alumni-heading {
+  margin: 1.75rem 0 0.25rem;
+  font-size: 1.2rem;
+}
+
+.alumni-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 50rem;
+}
+
+.alumni-list li {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.alumni-list p {
+  margin: 0;
+}
+
+.alumni-work {
+  margin-top: 0.15rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.alumni-work cite {
+  font-style: italic;
+}
+
 /* ---------- Publications ---------- */
 .pub-list {
   padding-left: 1.25rem;
