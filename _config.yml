@@ -17,10 +17,10 @@ email: cnwahlhe@uncg.edu
 # paste the random string that FormSubmit offers between the quotes below.
 inquiry_form_id: ""
 
-# Where the site is served. When the uncgmaclab.com domain is moved here,
-# set url to "https://www.uncgmaclab.com" and baseurl to "" (empty).
-url: "https://uncg-mac-lab.github.io"
-baseurl: "/maclab-website"
+# Where the site is served. The domain is set in the repository's
+# Settings -> Pages (Custom domain), which keeps it in the CNAME file.
+url: "https://www.uncgmaclab.com"
+baseurl: ""
 
 # Top navigation, in order.
 nav:

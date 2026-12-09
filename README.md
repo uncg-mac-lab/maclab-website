@@ -1,7 +1,7 @@
 # maclab-website
 
 Lab website, built with [Jekyll](https://jekyllrb.com/) and hosted on GitHub Pages.
-Live site (once Pages is turned on): https://uncg-mac-lab.github.io/maclab-website/
+Live site: https://www.uncgmaclab.com/
 
 ## Editing the site
 
@@ -27,11 +27,23 @@ December 2, 2026, and publication details were checked against Crossref.
 `PUBLICATIONS-CHECKLIST.md` (not part of the website) lists the publications
 that still need a final PDF.
 
-## Turning on GitHub Pages (one time)
+## Hosting and the domain
 
-1. On GitHub, open the repository's **Settings → Pages**.
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**,
-   then choose branch **main** and folder **/ (root)**, and click **Save**.
+GitHub Pages builds the site from the **main** branch (repository
+**Settings → Pages**, Source: **Deploy from a branch**, folder **/ (root)**).
+
+The domain uncgmaclab.com is registered at Wix (Domains in the Wix account,
+renewed there each year), but the site itself is served by GitHub. Its DNS
+records, under **Manage DNS Records** in Wix, point to GitHub:
+
+- A records (host blank): 185.199.108.153, 185.199.109.153,
+  185.199.110.153, 185.199.111.153
+- CNAME record: www → uncg-mac-lab.github.io
+- TXT record: `_github-pages-challenge-uncg-mac-lab`, which keeps the domain
+  verified for the uncg-mac-lab organization. Leave it in place.
+
+The custom domain (www.uncgmaclab.com) is entered in **Settings → Pages**,
+which stores it in the `CNAME` file. Do not delete that file.
 
 ## The Join Us inquiry form
 
@@ -51,4 +63,4 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Then open http://localhost:4000/maclab-website/
+Then open http://localhost:4000/
