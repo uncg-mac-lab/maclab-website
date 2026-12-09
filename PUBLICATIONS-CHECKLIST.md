@@ -7,21 +7,21 @@ December 8, 2026.
 To add or replace a PDF: put the file in `assets/pdf/`, then set `pdf:` to its
 file name in `_data/publications.yml`.
 
-## Needs a final PDF (1)
+## Needs a final PDF (0)
 
-- [ ] Goldman, A. C., Leonard, A. M., Kemp, P. L., & Wahlheim, C. N. (2026). Reminders of false information during corrections enhance subsequent memory in older and younger adults  
-  Only a preprint is linked. The published version is not open access.
+None.
 
 ## Check whether this PDF is the final version (1)
 
 - [ ] Wahlheim, C. N., & Richmond, L. L. (2026). Memory-based similar lure rejections promote subsequent memory for relative recency  
   `wahlheim-2026-memory-based-similar-lure-rejections.pdf` - PDF has 38 pages; no published page range to compare (article-numbered or not yet in an issue). The published version is not open access.
 
-## Looks final (66)
+## Looks final (67)
 
 Page counts match the published version (allowing for a publisher cover page),
 or the PDF is the publisher's version of an article-numbered paper.
 
+- [x] Goldman, A. C., Leonard, A. M., Kemp, P. L., & Wahlheim, C. N. (2026). Reminders of false information during corrections enhance subsequent memory in older and younger adults
 - [x] Seo, M. S., Wahlheim, C. N., & Giovanello, K. S. (2026). Stronger mnemonic prediction errors can disproportionately impair memory updating in older adults
 - [x] Wahlheim, C. N., Ward, G., & Cox, S. W. (2026). Retroactive facilitation and change awareness across lags and retention intervals
 - [x] Cox, S. W., Kelley, C. M., Antony, J. W., & Wahlheim, C. N. (2026). Test delay and change awareness moderate retroactive and proactive memory effects
