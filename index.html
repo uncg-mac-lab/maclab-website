@@ -7,29 +7,27 @@ intro: >-
   memory when the world changes, how they tell apart similar experiences, and how
   memory and cognitive control differ across people and with age. We also apply
   this work to correcting misinformation.
-scene_caption: >-
-  Stills from two days of the same everyday activity. On the second day, the
-  actor unlocks her front door a different way. We study how people notice and
-  remember changes like this one.
-# Screen readers announce this in place of the two drawings.
-scene_description: >-
-  Two video stills of an actor unlocking her front door from inside. On day 1
-  she turns the deadbolt. On day 2 she uses the lock on the door handle instead.
+# The headline question. <span class="accent"> colors a word blue;
+# <span class="hl"> gives it the gold highlight.
+headline: How does <span class="accent">memory</span> keep up with a <span class="hl">changing world</span>?
 # The three research areas shown on the home page. Each link goes to that
-# section of the Research page.
+# section of the Research page. Icons are in assets/img/icons/.
 areas:
   - title: Updating Memory and Remembering Changes
+    icon: updating
     text: >-
       How noticing and later remembering changes helps people update memory, and
       how reminders of false claims can make corrections of misinformation more
       effective.
     link: /research/#updating-memory-and-remembering-changes
   - title: Mnemonic Discrimination
+    icon: discrimination
     text: >-
       How people tell current experiences apart from memories of similar events,
       how this ability differs with age, and whether exercise can improve it.
     link: /research/#mnemonic-discrimination
   - title: Individual and Age Differences in Memory and Control
+    icon: differences
     text: >-
       How working memory, sustained attention, and age relate to the ways people
       search memory and resist interference from competing memories.
@@ -37,48 +35,32 @@ areas:
 ---
 {% assign director = site.data.people | where: "group", "pi" | first %}
 <section class="hero">
-  <div class="container hero-grid">
-    <div class="hero-text">
-      <h1>{{ site.title }}</h1>
-      <p class="hero-intro">{{ page.intro }}</p>
-      {% if director %}
-      <p class="hero-director">Directed by <a href="{{ '/people/' | relative_url }}">{{ director.name }}</a>, {{ director.role | split: "; " | last }}</p>
-      {% endif %}
-      <p class="button-row">
-        <a class="button" href="{{ '/research/' | relative_url }}">Our research</a>
-        <a class="button button-secondary" href="{{ '/join/' | relative_url }}">Join the lab</a>
-      </p>
-    </div>
-    <figure class="scene">
-      <div class="scene-panels" role="img" aria-label="{{ page.scene_description | strip }}">
-        <div class="scene-panel">
-          <img src="{{ '/assets/img/scenes/door-day1.svg' | relative_url }}" alt="" width="400" height="300">
-          <span class="scene-label" aria-hidden="true">Day 1</span>
-        </div>
-        <div class="scene-panel">
-          <img src="{{ '/assets/img/scenes/door-day2.svg' | relative_url }}" alt="" width="400" height="300">
-          <span class="scene-label" aria-hidden="true">Day 2</span>
-        </div>
-      </div>
-      <figcaption>{{ page.scene_caption }}</figcaption>
-    </figure>
+  <div class="container hero-inner">
+    <h2 class="headline">{{ page.headline }}</h2>
+    <p class="hero-intro">{{ page.intro }}</p>
+    {% if director %}
+    <p class="hero-director">Directed by <a href="{{ '/people/' | relative_url }}">{{ director.name }}</a>, {{ director.role | split: "; " | last }}</p>
+    {% endif %}
   </div>
 </section>
 
-<section class="band" aria-labelledby="areas-heading">
-  <div class="container">
-    <h2 id="areas-heading" class="section-heading">Research</h2>
-    <div class="areas-grid">
-      {% for area in page.areas %}
-      <a class="area-card" href="{{ area.link | relative_url }}">
-        <h3>{{ area.title }}</h3>
-        <p>{{ area.text }}</p>
-        <span class="area-more" aria-hidden="true">Read more &rarr;</span>
-      </a>
-      {% endfor %}
-    </div>
+<div class="container">{% include divider.html %}</div>
+
+<section class="container research-areas" aria-labelledby="areas-heading">
+  <h2 id="areas-heading" class="centered-heading">Our research</h2>
+  <div class="areas-grid">
+    {% for area in page.areas %}
+    <a class="area-card" href="{{ area.link | relative_url }}">
+      {% if area.icon %}<img class="area-icon" src="{{ area.icon | prepend: '/assets/img/icons/' | append: '.svg' | relative_url }}" alt="" width="64" height="64">{% endif %}
+      <h3>{{ area.title }}</h3>
+      <p>{{ area.text }}</p>
+      <span class="area-more" aria-hidden="true">Read more &rarr;</span>
+    </a>
+    {% endfor %}
   </div>
 </section>
+
+<div class="container">{% include divider.html %}</div>
 
 <section class="container home-columns">
   <div>

@@ -137,10 +137,59 @@ img {
   left: 0;
 }
 
-/* ---------- Header ---------- */
-.site-header {
-  background: var(--navy);
+/* ---------- Banner (masthead) ----------
+   The wave banner sits behind the menu and the page title on every page.
+   It is taller on the home page. */
+.masthead {
+  background-color: var(--navy);
+  background-size: cover;
+  background-position: center;
   border-bottom: 4px solid var(--gold);
+  color: #fff;
+}
+
+.masthead-body {
+  padding-top: 1.5rem;
+  padding-bottom: 2.75rem;
+}
+
+.masthead h1 {
+  color: #fff;
+  font-size: 2.6rem;
+}
+
+.masthead-sub {
+  margin: 0.4rem 0 0;
+  color: #e3eaf4;
+  font-size: 1.15rem;
+  max-width: 48rem;
+}
+
+.masthead-home .masthead-body {
+  padding-top: 3rem;
+  padding-bottom: 4.5rem;
+}
+
+.masthead-brand {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.lab-mark {
+  width: 96px;
+  height: 96px;
+  flex: none;
+}
+
+.masthead-home h1 {
+  font-size: 3.1rem;
+  letter-spacing: -0.015em;
+}
+
+/* ---------- Header (menu row inside the banner) ---------- */
+.site-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 .header-inner {
@@ -155,26 +204,41 @@ img {
 
 .brand {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
   text-decoration: none;
   line-height: 1.2;
+}
+
+.brand img {
+  width: 36px;
+  height: 36px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
 }
 
 .brand-name {
   color: #fff;
   font-weight: 700;
-  font-size: 1.3rem;
+  font-size: 1.15rem;
 }
 
 .brand-sub {
   color: var(--gold);
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.02em;
 }
 
 .brand:hover .brand-name {
   color: var(--gold-light);
+}
+
+.site-header nav {
+  margin-left: auto;
 }
 
 .site-header nav ul {
@@ -200,20 +264,7 @@ img {
   border-bottom-color: var(--gold);
 }
 
-/* ---------- Inner page title band ---------- */
-.page-header {
-  background: var(--bg-alt);
-  border-bottom: 1px solid var(--border);
-  padding: 2.25rem 0 2rem;
-}
-
-.page-intro {
-  margin: 0.5rem 0 0;
-  color: var(--muted);
-  font-size: 1.15rem;
-  max-width: 48rem;
-}
-
+/* ---------- Inner pages ---------- */
 .page-body {
   padding-top: 1rem;
   padding-bottom: 3.5rem;
@@ -225,7 +276,36 @@ img {
 
 .page-body > h2:first-child,
 .page-body > *:first-child > h2:first-child {
-  margin-top: 1.5rem;
+  margin-top: 1.75rem;
+}
+
+/* ---------- Divider: a thin line with three small tiles ---------- */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 26rem;
+  margin: 0.5rem auto;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #b7c2d0;
+}
+
+.divider span {
+  width: 8px;
+  height: 8px;
+  border-radius: 1px;
+  background: var(--navy);
+  transform: rotate(45deg);
+}
+
+.divider span:nth-child(2) {
+  background: var(--gold);
 }
 
 /* ---------- Buttons ---------- */
@@ -270,25 +350,41 @@ img {
   white-space: nowrap;
 }
 
-/* ---------- Home: hero ---------- */
+/* ---------- Home: headline question ---------- */
 .hero {
-  padding: 3.5rem 0 3rem;
+  padding: 3.25rem 0 2.25rem;
+  text-align: center;
 }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
-  gap: 3rem;
-  align-items: center;
+.hero-inner {
+  max-width: 54rem;
 }
 
-.hero h1 {
-  font-size: 2.6rem;
+.headline {
+  font-size: 2.75rem;
+  line-height: 1.2;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--text);
+  letter-spacing: -0.015em;
+}
+
+.headline .accent {
+  color: var(--navy-mid);
+}
+
+.headline .hl {
+  color: var(--navy);
+  background: linear-gradient(transparent 68%, var(--gold) 68%, var(--gold) 90%, transparent 90%);
+  padding: 0 0.04em;
+  white-space: nowrap;
 }
 
 .hero-intro {
   font-size: 1.15rem;
-  margin: 1rem 0 0;
+  margin: 1.5rem auto 0;
+  max-width: 46rem;
 }
 
 .hero-director {
@@ -296,73 +392,51 @@ img {
   color: var(--muted);
 }
 
-.scene {
-  margin: 0;
-}
-
-.scene-panels {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-}
-
-.scene-panel img {
-  display: block;
-  width: 100%;
-  border: 1px solid var(--navy);
-  border-radius: var(--radius);
-}
-
-.scene-label {
-  display: block;
-  margin-top: 0.4rem;
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--navy);
-}
-
-.scene figcaption {
-  margin-top: 0.75rem;
-  color: var(--muted);
-  font-size: 0.98rem;
-}
-
 /* ---------- Home: research areas ---------- */
-.band {
-  background: var(--bg-alt);
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  padding: 0.5rem 0 3rem;
+.research-areas {
+  padding-bottom: 2rem;
 }
 
-.section-heading {
-  font-size: 1.5rem;
+.centered-heading {
+  text-align: center;
+  border: 0;
+  font-size: 1.75rem;
+  margin: 1.75rem 0 1.75rem;
+  padding: 0;
 }
 
 .areas-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.25rem;
+  gap: 1.5rem;
 }
 
 .area-card {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
   background: #fff;
   border: 1px solid var(--border);
-  border-top: 4px solid var(--navy);
-  border-radius: 0 0 var(--radius) var(--radius);
-  padding: 1.25rem 1.25rem 1.1rem;
+  border-radius: var(--radius);
+  padding: 1.75rem 1.5rem 1.4rem;
   color: var(--text);
   text-decoration: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.area-icon {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 0.5rem;
 }
 
 .area-card h3 {
-  margin-top: 0;
+  margin-top: 0.25rem;
 }
 
 .area-card p {
-  margin: 0.4rem 0 1rem;
+  margin: 0.5rem 0 1rem;
   flex: 1;
 }
 
@@ -372,7 +446,8 @@ img {
 }
 
 .area-card:hover {
-  border-top-color: var(--gold);
+  border-color: var(--navy-mid);
+  box-shadow: 0 2px 10px rgba(15, 32, 68, 0.08);
   color: var(--text);
 }
 
@@ -381,6 +456,10 @@ img {
 }
 
 /* ---------- Home: news and publications ---------- */
+.section-heading {
+  font-size: 1.5rem;
+}
+
 .home-columns {
   display: grid;
   grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
@@ -784,7 +863,6 @@ img {
 
 /* ---------- Medium screens ---------- */
 @media (max-width: 900px) {
-  .hero-grid,
   .home-columns {
     grid-template-columns: 1fr;
     gap: 2rem;
@@ -811,19 +889,45 @@ img {
   }
 
   .hero {
-    padding: 2rem 0 2rem;
+    padding: 2.25rem 0 1.5rem;
   }
 
-  .hero h1 {
+  .headline {
+    font-size: 2rem;
+  }
+
+  .masthead h1 {
+    font-size: 2rem;
+  }
+
+  .masthead-home h1 {
     font-size: 2.1rem;
   }
 
-  .scene-panels {
-    gap: 0.6rem;
+  .masthead-home .masthead-body {
+    padding-top: 1.75rem;
+    padding-bottom: 2.75rem;
   }
 
-  .page-header {
-    padding: 1.5rem 0 1.25rem;
+  .masthead-brand {
+    gap: 1rem;
+  }
+
+  .lab-mark {
+    width: 64px;
+    height: 64px;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .site-header nav {
+    margin-left: 0;
+  }
+
+  .site-header nav ul {
+    gap: 0.25rem 1.1rem;
   }
 
   .inquiry-form {
