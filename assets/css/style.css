@@ -1049,15 +1049,6 @@ img {
   line-height: 1.45;
 }
 
-/* A wide figure spans the full width below a theme's text. */
-.theme-figure-wide {
-  margin-top: 2rem;
-}
-
-.theme-figure-wide figcaption {
-  max-width: 60rem;
-}
-
 .selected-pubs {
   margin-top: 2rem;
   background: var(--bg-alt);
