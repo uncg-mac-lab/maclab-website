@@ -763,6 +763,115 @@ img {
   border-radius: var(--radius);
 }
 
+/* Slideshow items (a gallery in news.yml) get a wider photo column. */
+.news-item.has-gallery {
+  grid-template-columns: minmax(0, 28rem) minmax(0, 1fr);
+}
+
+/* Slideshow: without JavaScript the photos sit one under another; with it
+   they share one frame (as tall as the tallest photo, so nothing jumps) and
+   the buttons step through them. Photos are shown whole, never cropped. */
+.slideshow {
+  width: 100%;
+}
+
+.slideshow-slides {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.slide {
+  margin: 0;
+}
+
+.slide figcaption {
+  margin-top: 0.45rem;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.js .slideshow-slides {
+  gap: 0;
+  background: var(--bg-alt);
+  border-radius: var(--radius);
+}
+
+.js .slide {
+  grid-area: 1 / 1;
+  align-self: center;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.25s ease, visibility 0s linear 0.25s;
+}
+
+.js .slide.is-active {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.25s ease;
+}
+
+.js .slide .news-photo-link {
+  width: fit-content;
+  margin-inline: auto;
+}
+
+/* A tall photo is shown smaller rather than making the whole frame tall. */
+.js .slide .news-photo {
+  max-height: 24rem;
+  object-fit: contain;
+}
+
+.js .slide figcaption {
+  padding: 0 0.75rem 0.6rem;
+}
+
+.slideshow-controls:not([hidden]) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 0.6rem;
+}
+
+.slideshow-controls button {
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--navy);
+  cursor: pointer;
+}
+
+.slideshow-controls button:hover {
+  border-color: var(--navy-mid);
+  background: var(--bg-alt);
+}
+
+.slideshow-controls button:focus-visible {
+  outline: 2px solid var(--navy-mid);
+  outline-offset: 2px;
+}
+
+.slideshow-count {
+  min-width: 4.5em;
+  font-size: 0.9rem;
+  color: var(--muted);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .slide,
+  .js .slide.is-active {
+    transition: none;
+  }
+}
+
 /* ---------- People ----------
    One row per person: the photo on the left, shown whole (never cropped),
    with the name and bio beside it. */
@@ -929,6 +1038,10 @@ img {
     grid-template-columns: 12rem minmax(0, 1fr);
     gap: 1.5rem;
   }
+
+  .news-item.has-gallery {
+    grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
+  }
 }
 
 /* ---------- Small screens ---------- */
@@ -1075,6 +1188,21 @@ img {
 
   .news-item.has-image .news-text > p:nth-child(3) {
     margin-top: 0.9rem;
+  }
+
+  /* Slideshows on phones: headline first, then the slideshow at full width. */
+  .news-item.has-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .news-item.has-gallery .news-media {
+    grid-row: auto;
+    order: 2;
+    margin-top: 0.9rem;
+  }
+
+  .news-item.has-gallery h2 {
+    align-self: start;
   }
 }
 

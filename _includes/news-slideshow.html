@@ -1,0 +1,21 @@
+{% comment %}
+  A slideshow of news photos (assets/js/slideshow.js runs the buttons).
+  slides: list of {image, alt, caption}   title: the news headline   lazy: true to load on scroll
+  Without JavaScript the photos simply appear one under another.
+{% endcomment %}
+<div class="slideshow" data-slideshow role="group" aria-roledescription="slideshow" aria-label="Photos: {{ include.title | escape }}">
+  <div class="slideshow-slides">
+    {% for slide in include.slides %}
+    {% assign slide_lazy = include.lazy %}{% unless forloop.first %}{% assign slide_lazy = true %}{% endunless %}
+    <figure class="slide{% if forloop.first %} is-active{% endif %}">
+      {% include news-image.html file=slide.image alt=slide.alt lazy=slide_lazy %}
+      {% if slide.caption %}<figcaption>{{ slide.caption }}</figcaption>{% endif %}
+    </figure>
+    {% endfor %}
+  </div>
+  <div class="slideshow-controls" hidden>
+    <button type="button" class="slideshow-prev" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <span class="slideshow-count" aria-live="polite">1 of {{ include.slides.size }}</span>
+    <button type="button" class="slideshow-next" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+</div>

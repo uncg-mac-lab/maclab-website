@@ -11,11 +11,17 @@
 #          long side is plenty).
 #   image_alt: a short description of the photo for screen readers, in quotes.
 #   image2, image2_alt: optional second photo, shown below the first.
+#   gallery: optional slideshow, used instead of image. List each photo with
+#          "- image:" and "alt:" (and an optional "caption:" shown under it),
+#          as in the Psychonomics items below. The first photo shows first.
 
 - date: November 2026
   title: MAC Lab Showcases Its Research at Psychonomics in San Diego
-  image: 2026-psychonomics-san-diego.jpg
-  image_alt: "Bayley Wellons beside her poster at Psychonomics in San Diego"
+  gallery:
+    - image: 2026-psychonomics-san-diego-1.jpg
+      alt: "Bayley Wellons beside her poster at Psychonomics in San Diego"
+    - image: 2026-psychonomics-san-diego-2.jpg
+      alt: "A lab member beside a poster on sustained attention and recognition memory"
 
 - date: November 5, 2026
   title: Another Graduate Student Defends Master's Thesis
@@ -57,13 +63,31 @@
 
 - date: November 2025
   title: MAC Lab Showcases Its Research at Psychonomics in Denver
-  image: 2025-psychonomics-denver.jpg
-  image_alt: "A lab member talks with a visitor at a MAC Lab poster at Psychonomics in Denver"
+  gallery:
+    - image: 2025-psychonomics-denver-1.jpg
+      alt: "A lab member talks with a visitor at a MAC Lab poster"
+    - image: 2025-psychonomics-denver-2.jpg
+      alt: "A lab member beside a MAC Lab poster"
+    - image: 2025-psychonomics-denver-3.jpg
+      alt: "A lab member explains a MAC Lab poster to a visitor"
+    - image: 2025-psychonomics-denver-4.jpg
+      alt: "A lab member beside a MAC Lab poster"
+    - image: 2025-psychonomics-denver-5.jpg
+      alt: "Visitors at a MAC Lab poster in the poster hall"
+    - image: 2025-psychonomics-denver-6.jpg
+      alt: "A lab member beside a MAC Lab poster"
+    - image: 2025-psychonomics-denver-7.jpg
+      alt: "Lab members at dinner during the conference"
 
 - date: September 2025
   title: MAC Lab Represents at UNCG Psychology Graduate Research Colloquium
-  image: 2025-graduate-research-colloquium.jpg
-  image_alt: "A MAC Lab talk on the auditorium screen at the Graduate Research Colloquium"
+  gallery:
+    - image: 2025-graduate-research-colloquium-1.jpg
+      alt: "Title slide of a MAC Lab talk on proactive interference and sustained attention, in the colloquium auditorium"
+    - image: 2025-graduate-research-colloquium-2.jpg
+      alt: "Title slide of Samuel Cox's talk on thought probes and memory performance"
+    - image: 2025-graduate-research-colloquium-3.jpg
+      alt: "Aaron Goldman presenting his talk on news source trustworthiness and corrections"
 
 - date: September 26, 2025
   title: Graduate Student Wins Lindsey Award for Best First Author Paper
@@ -97,8 +121,17 @@
 
 - date: November 2024
   title: MAC Lab Shows Up and Shows Out at Psychonomics in NYC
-  image: 2024-psychonomics-nyc.jpg
-  image_alt: "A lab member beside a MAC Lab poster at Psychonomics in New York"
+  gallery:
+    - image: 2024-psychonomics-nyc-1.jpg
+      alt: "A lab member beside a MAC Lab poster at Psychonomics in New York"
+    - image: 2024-psychonomics-nyc-2.jpg
+      alt: "Visitors talk with a lab member at a MAC Lab poster"
+    - image: 2024-psychonomics-nyc-3.jpg
+      alt: "A lab member beside a MAC Lab poster"
+    - image: 2024-psychonomics-nyc-4.jpg
+      alt: "A lab member talks with visitors at a MAC Lab poster"
+    - image: 2024-psychonomics-nyc-5.jpg
+      alt: "Lab members at dinner in New York"
 
 - date: September 2024
   title: Lab Director Wins Alumus of the Year Award from Illinois State University
@@ -394,5 +427,19 @@
 
 - date: '2018'
   title: 2018 North Carolina Cognition Conference
-  image: 2018-nc-cognition-conference.jpg
-  image_alt: "Tim Alexander, Dr. Wahlheim, and keynote speaker Dr. Ian Dobbins discussing a MAC Lab poster"
+  gallery:
+    - image: 2018-nc-cognition-conference-1.jpg
+      alt: "Three people discussing a MAC Lab poster"
+      caption: "Tim Alexander, Dr. Chris Wahlheim, and keynote speaker, Dr. Ian Dobbins discuss Retrieval Induced Context Change in Dual-List Free Recall: Individual Differences in List Isolation."
+    - image: 2018-nc-cognition-conference-2.jpg
+      alt: "Sydney Cody presenting her poster"
+      caption: "Sydney Cody discusses Retroactive Effects of Memory in Older and Younger Adults: The Role of Remembering Change."
+    - image: 2018-nc-cognition-conference-3.jpg
+      alt: "Four lab members standing together in front of a poster"
+      caption: "Carson Peske, Tim Alexander, Cayla Kitts, and Caroline Infante Arismendi."
+    - image: 2018-nc-cognition-conference-4.jpg
+      alt: "Tim Alexander beside his poster"
+      caption: "Tim Alexander."
+    - image: 2018-nc-cognition-conference-5.jpg
+      alt: "Sydney Cody beside her poster"
+      caption: "Sydney Cody."

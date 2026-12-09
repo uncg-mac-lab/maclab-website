@@ -8,8 +8,12 @@ permalink: /news/
 {% for item in site.data.news %}
 {% assign anchor = item.title | append: " " | append: item.date | slugify %}
 {% assign lazy = false %}{% if forloop.index > 5 %}{% assign lazy = true %}{% endif %}
-<article class="news-item{% if item.image %} has-image{% endif %}" id="{{ anchor }}">
-  {% if item.image %}
+<article class="news-item{% if item.gallery %} has-image has-gallery{% elsif item.image %} has-image{% endif %}" id="{{ anchor }}">
+  {% if item.gallery %}
+  <div class="news-media">
+    {% include news-slideshow.html slides=item.gallery title=item.title lazy=lazy %}
+  </div>
+  {% elsif item.image %}
   <div class="news-media">
     {% include news-image.html file=item.image alt=item.image_alt lazy=lazy %}
     {% if item.image2 %}{% include news-image.html file=item.image2 alt=item.image2_alt lazy=lazy %}{% endif %}
@@ -22,3 +26,5 @@ permalink: /news/
   </div>
 </article>
 {% endfor %}
+
+<script src="{{ '/assets/js/slideshow.js' | relative_url }}" defer></script>
