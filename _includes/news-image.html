@@ -1,7 +1,6 @@
 {% comment %}
-  One news photo. Clicking it opens the full-size file.
+  One news photo in its square frame. Clicking it opens the full-size file.
   file: name in assets/img/news/   alt: description   lazy: true to load it on scroll
 {% endcomment %}
-{% assign size = site.data.news_image_sizes[include.file] %}
 {% assign src = include.file | prepend: '/assets/img/news/' | relative_url %}
-<a class="news-photo-link" href="{{ src }}"><img class="news-photo" src="{{ src }}" alt="{{ include.alt | escape }}"{% if size %} width="{{ size[0] }}" height="{{ size[1] }}"{% endif %}{% if include.lazy %} loading="lazy"{% endif %} decoding="async"></a>
+<a class="news-photo-link" href="{{ src }}"><img class="news-photo" src="{{ src }}" alt="{{ include.alt | escape }}"{% if include.lazy %} loading="lazy"{% endif %} decoding="async"></a>
