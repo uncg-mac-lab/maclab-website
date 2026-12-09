@@ -1,0 +1,63 @@
+# Graduate student alumni, listed at the bottom of the People page as text
+# (no photos or bios) under "Doctoral" and "Master's" headings.
+#
+# When a student graduates, remove their block from people.yml and add an entry
+# here at the top of the right list (lists run newest first; students who
+# graduated in the same year are in alphabetical order by last name). Someone
+# who earned both degrees in the lab has an entry in each list.
+#
+#   degree: phd or masters (picks the list)
+#   year:   graduation year
+#   title:  dissertation or thesis title, in sentence case as on Digital Greensboro
+#   url:    the record on Digital Greensboro (www.digitalgreensboro.org), UNCG's
+#           repository for theses and dissertations, which replaced NC DOCKS.
+#           Leave it blank until the record is posted; the title then shows
+#           without a link.
+
+- name: Paige Kemp
+  degree: phd
+  year: 2024
+  title: "Understanding the effects of fake news corrections on memory and belief accuracy: The roles of reminders, retrieval, and repetition"
+  url: https://www.digitalgreensboro.org/record/16916
+
+- name: Sydney Garlitch
+  degree: phd
+  year: 2022
+  title: Examining the associations between adult age differences, attention, and episodic memory updating
+  url: https://www.digitalgreensboro.org/record/11011
+
+- name: Aaron Goldman
+  degree: masters
+  year: 2026
+  title: Separate effects of news source and correction format on beliefs in false headlines in US Democrats and Republicans
+  url: https://www.digitalgreensboro.org/record/613099
+
+- name: Paige Kemp
+  degree: masters
+  year: 2021
+  title: Adult age differences in the forward testing effect
+  url: https://www.digitalgreensboro.org/record/12128
+
+- name: Jong Won Lee
+  degree: masters
+  year: 2021
+  title: The role of attention to changes in episodic memory updating
+  url: https://www.digitalgreensboro.org/record/12425
+
+- name: Sydney Smith
+  degree: masters
+  year: 2021
+  title: "Spacing by retention interval interactions in retroactive effects of memory: The role of detecting and remembering change"
+  url: https://www.digitalgreensboro.org/record/14616
+
+- name: Tim Alexander
+  degree: masters
+  year: 2019
+  title: The effect of peers’ beliefs on change-recollection driven rejection of misinformation
+  url: https://www.digitalgreensboro.org/record/16705
+
+- name: Sydney Garlitch
+  degree: masters
+  year: 2019
+  title: The role of attentional fluctuation in recollecting episodic changes
+  url: https://www.digitalgreensboro.org/record/11012
