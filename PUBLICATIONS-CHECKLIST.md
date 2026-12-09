@@ -2,7 +2,7 @@
 
 This file is not part of the website. It tracks which publications still need
 a final (published) PDF in `assets/pdf/`. Generated December 2, 2026; updated
-December 8, 2026.
+December 9, 2026.
 
 To add or replace a PDF: put the file in `assets/pdf/`, then set `pdf:` to its
 file name in `_data/publications.yml`.
@@ -11,12 +11,11 @@ file name in `_data/publications.yml`.
 
 None.
 
-## Check whether this PDF is the final version (1)
+## Check whether this PDF is the final version (0)
 
-- [ ] Wahlheim, C. N., & Richmond, L. L. (2026). Memory-based similar lure rejections promote subsequent memory for relative recency  
-  `wahlheim-2026-memory-based-similar-lure-rejections.pdf` - PDF has 38 pages; no published page range to compare (article-numbered or not yet in an issue). The published version is not open access.
+None.
 
-## Looks final (67)
+## Looks final (68)
 
 Page counts match the published version (allowing for a publisher cover page),
 or the PDF is the publisher's version of an article-numbered paper.
@@ -27,6 +26,7 @@ or the PDF is the publisher's version of an article-numbered paper.
 - [x] Cox, S. W., Kelley, C. M., Antony, J. W., & Wahlheim, C. N. (2026). Test delay and change awareness moderate retroactive and proactive memory effects
 - [x] Fiedler, J. L., Giovanello, K. S., Wiley, R. W., & Wahlheim, C. N. (2026). A role for context-cued study-phase retrievals in episodic memory updating
 - [x] Wahlheim, C. N., Kemp, P. L., Wiley, R. W., & Engelhardt, A. M. (2026). Sustaining corrected beliefs in false news headlines over time: The roles of correction format and recognizing corrections
+- [x] Wahlheim, C. N., & Richmond, L. L. (2026). Memory-based similar lure rejections promote subsequent memory for relative recency
 - [x] Wahlheim, C. N., Dobbins, I. G. & Wellons, B. M. (2026). Mnemonic discrimination language evinces recollection rejection of similar lures
 - [x] Parks, C. M., Yonelinas, A. P., & Wahlheim, C. N. (2026). Towards a unified theory of false memory for similar episodes
 - [x] Wellons, B. M. & Wahlheim, C. N. (2025). Misinformation reminders enhance belief updating and memory for corrections: The role of attention during encoding revealed by eye tracking
