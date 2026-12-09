@@ -5,7 +5,25 @@ title: News
 permalink: /news/
 ---
 
+{% comment %} The year is the last word of each item's date, e.g. "November 19-22, 2026". {% endcomment %}
+{% assign years = "" %}
 {% for item in site.data.news %}
+  {% assign year = item.date | split: " " | last %}
+  {% unless years contains year %}{% assign years = years | append: year | append: "," %}{% endunless %}
+{% endfor %}
+{% assign year_list = years | split: "," %}
+
+<nav class="news-years" aria-label="News by year">
+  {% for year in year_list %}<a href="#year-{{ year }}">{{ year }}</a>{% endfor %}
+</nav>
+
+{% assign current_year = "" %}
+{% for item in site.data.news %}
+{% assign year = item.date | split: " " | last %}
+{% if year != current_year %}
+<h2 class="news-year" id="year-{{ year }}">{{ year }}</h2>
+{% assign current_year = year %}
+{% endif %}
 {% assign anchor = item.title | append: " " | append: item.date | slugify %}
 {% assign lazy = false %}{% if forloop.index > 5 %}{% assign lazy = true %}{% endif %}
 <article class="news-item{% if item.gallery or item.image %} has-image{% endif %}" id="{{ anchor }}">
@@ -19,7 +37,7 @@ permalink: /news/
   </div>
   {% endif %}
   <div class="news-text">
-    <h2>{{ item.title }}</h2>
+    <h3>{{ item.title }}</h3>
     <p class="news-date">{{ item.date }}</p>
     {% if item.text %}{{ item.text | markdownify }}{% endif %}
   </div>

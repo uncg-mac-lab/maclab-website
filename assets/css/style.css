@@ -701,7 +701,7 @@ img {
   scroll-margin-top: 1rem;
 }
 
-.news-item h2 {
+.news-item h3 {
   margin-bottom: 0.25rem;
 }
 
@@ -728,11 +728,49 @@ img {
   border-bottom: 1px solid var(--border);
 }
 
-.news-item.has-image:first-child {
+.news-year + .news-item.has-image {
   padding-top: 0.75rem;
 }
 
-.news-item.has-image h2 {
+/* News page: stories grouped under year headings, with a row of year links
+   at the top. */
+.prose > .news-years,
+.prose > .news-year {
+  max-width: 64rem;
+}
+
+.news-years {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.news-years a {
+  padding: 0.3rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--navy);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+}
+
+.news-years a:hover,
+.news-years a:focus-visible {
+  border-color: var(--navy-mid);
+  background: var(--bg-alt);
+}
+
+.news-year {
+  margin: 2.75rem 0 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--navy);
+  font-size: 1.75rem;
+  scroll-margin-top: 1rem;
+}
+
+.news-item.has-image h3 {
   margin: 0 0 0.3rem;
   padding-bottom: 0;
   border-bottom: 0;
@@ -1138,7 +1176,7 @@ img {
     display: contents;
   }
 
-  .news-item.has-image h2 {
+  .news-item.has-image h3 {
     font-size: 1.15rem;
   }
 
@@ -1153,7 +1191,7 @@ img {
     margin-top: 0.9rem;
   }
 
-  .news-item.has-image .news-text > :not(h2):not(.news-date) {
+  .news-item.has-image .news-text > :not(h3):not(.news-date) {
     order: 3;
   }
 
