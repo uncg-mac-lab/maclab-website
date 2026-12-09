@@ -710,6 +710,59 @@ img {
   font-size: 0.95rem;
 }
 
+/* News page items with a photo: one row per item, like the People page.
+   The photo sits on the left, shown whole (never cropped); a second photo,
+   if any, sits below the first. Clicking a photo opens the full-size file. */
+.prose > .news-item.has-image {
+  max-width: 64rem;
+}
+
+.news-item.has-image {
+  display: grid;
+  grid-template-columns: 16rem minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+  padding: 1.75rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.news-item.has-image:first-child {
+  padding-top: 0.75rem;
+}
+
+.news-item.has-image h2 {
+  margin: 0 0 0.3rem;
+  padding-bottom: 0;
+  border-bottom: 0;
+  font-size: 1.35rem;
+}
+
+.news-item.has-image .news-date {
+  margin-bottom: 0.75rem;
+}
+
+.news-text > :last-child {
+  margin-bottom: 0;
+}
+
+.news-media {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.news-photo-link {
+  display: block;
+  max-width: 100%;
+  line-height: 0;
+}
+
+.news-photo {
+  display: block;
+  border-radius: var(--radius);
+}
+
 /* ---------- People ----------
    One row per person: the photo on the left, shown whole (never cropped),
    with the name and bio beside it. */
@@ -871,6 +924,11 @@ img {
   .areas-grid {
     grid-template-columns: 1fr;
   }
+
+  .news-item.has-image {
+    grid-template-columns: 12rem minmax(0, 1fr);
+    gap: 1.5rem;
+  }
 }
 
 /* ---------- Small screens ---------- */
@@ -981,6 +1039,42 @@ img {
 
   .person-links {
     margin-top: 0.25rem;
+  }
+
+  /* News on phones: the photo sits beside the headline and date, and the
+     text runs full width below. */
+  .news-item.has-image {
+    grid-template-columns: 7rem minmax(0, 1fr);
+    column-gap: 1rem;
+    row-gap: 0;
+    padding: 1.4rem 0;
+  }
+
+  .news-item.has-image .news-text {
+    display: contents;
+  }
+
+  .news-item.has-image .news-media {
+    grid-row: 1 / span 2;
+    gap: 0.5rem;
+  }
+
+  .news-item.has-image h2 {
+    align-self: end;
+    font-size: 1.15rem;
+  }
+
+  .news-item.has-image .news-date {
+    align-self: start;
+    margin-bottom: 0;
+  }
+
+  .news-item.has-image .news-text > :not(h2):not(.news-date) {
+    grid-column: 1 / -1;
+  }
+
+  .news-item.has-image .news-text > p:nth-child(3) {
+    margin-top: 0.9rem;
   }
 }
 

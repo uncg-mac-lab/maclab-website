@@ -13,7 +13,7 @@ icon, then "Commit changes"). The live site updates about a minute later.
 | Lab name, tagline, department, email, menu | `_config.yml` |
 | Lab members | `_data/people.yml` (photos go in `assets/img/people/`) |
 | Publications | `_data/publications.yml` (PDFs go in `assets/pdf/`) |
-| News (home page shows the newest 5) | `_data/news.yml`, newest at the top |
+| News (home page shows the newest 5) | `_data/news.yml`, newest at the top (photos go in `assets/img/news/`) |
 | Home page text (headline, intro, research blurbs) | the top of `index.html` |
 | Banner, lab mark, research icons | `assets/img/` (`banner-waves.svg`, `lab-mark.svg`, `icons/`) |
 | Research page (text, figures, selected publications) | `research.html` (figures in `assets/img/research/`; selected papers are tagged `featured:` in `_data/publications.yml`) |
