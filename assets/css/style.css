@@ -451,6 +451,149 @@ img {
   color: var(--navy);
 }
 
+/* ---------- Join Us: inquiry form ---------- */
+.inquiry-form {
+  margin-top: 1.25rem;
+  padding: 1.5rem 1.75rem 1.25rem;
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--gold);
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.form-required-note {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 1.25rem;
+}
+
+.form-field {
+  margin: 0 0 1.15rem;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.form-field > label,
+.form-field > legend {
+  display: block;
+  padding: 0;
+  margin-bottom: 0.3rem;
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.form-hint {
+  display: block;
+  margin: -0.15rem 0 0.4rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.inquiry-form input[type="text"],
+.inquiry-form input[type="email"],
+.inquiry-form textarea {
+  display: block;
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  font: inherit;
+  color: var(--text);
+  background: #fff;
+  border: 1px solid #aab4c2;
+  border-radius: var(--radius);
+}
+
+.inquiry-form textarea {
+  resize: vertical;
+}
+
+.inquiry-form input::placeholder {
+  color: #7d8794;
+}
+
+.inquiry-form input:focus,
+.inquiry-form textarea:focus {
+  border-color: var(--navy-mid);
+}
+
+.form-field > .form-choice {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  margin: 0.25rem 0;
+  color: var(--text);
+  font-weight: 400;
+}
+
+.form-choice input {
+  accent-color: var(--navy);
+  transform: translateY(0.1em);
+}
+
+.inquiry-form input[type="file"] {
+  display: block;
+  width: 100%;
+  padding: 0.5rem;
+  font: inherit;
+  font-size: 0.97rem;
+  background: #fff;
+  border: 1px dashed #aab4c2;
+  border-radius: var(--radius);
+}
+
+.inquiry-form input[type="file"]::file-selector-button {
+  margin-right: 0.85rem;
+  padding: 0.4rem 0.9rem;
+  font: inherit;
+  font-weight: 600;
+  color: var(--navy);
+  background: var(--bg-alt);
+  border: 1px solid var(--navy);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.inquiry-form input[type="file"]::file-selector-button:hover {
+  background: var(--gold-light);
+}
+
+.form-submit {
+  margin: 1.5rem 0 0;
+}
+
+.inquiry-form button.button {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.inquiry-form button.button:disabled {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+.form-note {
+  margin: 0.9rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Hidden trap for spam bots; people never see it. */
+.form-honey {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 /* ---------- News ---------- */
 .news-list {
   list-style: none;
@@ -681,6 +824,14 @@ img {
 
   .page-header {
     padding: 1.5rem 0 1.25rem;
+  }
+
+  .inquiry-form {
+    padding: 1.1rem 1rem 1rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
   }
 
   .news-list li {
