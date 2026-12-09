@@ -158,6 +158,15 @@
     and hopes to learn more about factors that contribute to cognitive decline. In her free
     time Julia loves reading, baking, spending time with friends, and singing.
 
+# Graduate student alumni, most recent graduation first.
+- name: Aaron Goldman
+  role: Master's 2026
+  group: alumni
+  photo: aaron-goldman.jpg
+  email:
+  bio: Aaron earned his Master's degree in 2026. He is currently a PhD student in political
+    science at Stony Brook University.
+
 - name: Paige Kemp
   role: PhD 2024
   group: alumni
@@ -168,14 +177,6 @@
     role, she develops indices and benchmarks that are essential for global maritime trading
     and decision-making.
 
-- name: Jong Won Lee
-  role: Master's 2021
-  group: alumni
-  photo: jong-won-lee.jpg
-  email:
-  bio: Jong Won earned his Master's degree in 2021. He is currently a PhD student in the Biostatistics
-    department at Medical College of Wisconsin.
-
 - name: Sydney Garlitch
   role: PhD 2022
   group: alumni
@@ -184,13 +185,13 @@
   bio: Sydney earned her PhD in 2022. She is currently an Affiliate Professor in the Psychology
     Department at Grand Valley State University.
 
-- name: Aaron Goldman
-  role: Master's 2026
+- name: Jong Won Lee
+  role: Master's 2021
   group: alumni
-  photo: aaron-goldman.jpg
+  photo: jong-won-lee.jpg
   email:
-  bio: Aaron earned his Master's degree in 2026. He is currently a PhD student in political
-    science at Stony Brook University.
+  bio: Jong Won earned his Master's degree in 2021. He is currently a PhD student in the Biostatistics
+    department at Medical College of Wisconsin.
 
 - name: Sydney Smith
   role: Master's 2021
