@@ -28,10 +28,10 @@ nav:
     url: /research/
   - title: People
     url: /people/
-  - title: News
-    url: /news/
   - title: Publications
     url: /publications/
+  - title: News
+    url: /news/
   - title: Join Us
     url: /join/
 
