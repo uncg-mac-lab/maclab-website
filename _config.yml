@@ -7,15 +7,9 @@ description: >-
   Greensboro studies memory, misinformation, beliefs, and cognitive aging.
 university: University of North Carolina at Greensboro
 department: Department of Psychology
+# Lab email address. Used in the footer and on the Join Us page, where students
+# are asked to email their resume or CV here.
 email: cnwahlhe@uncg.edu
-
-# Join Us inquiry form. FormSubmit (formsubmit.co), a free form service, emails
-# each message to the address above with the student's resume or CV attached.
-# One-time step: the first message sent through the live form triggers an email
-# from FormSubmit asking you to activate the form. Click its link, and every
-# message after that is delivered. To keep your address out of the page's code,
-# paste the random string that FormSubmit offers between the quotes below.
-inquiry_form_id: ""
 
 # Where the site is served. The domain is set in the repository's
 # Settings -> Pages (Custom domain), which keeps it in the CNAME file.

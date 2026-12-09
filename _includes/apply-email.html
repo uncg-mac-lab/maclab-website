@@ -1,0 +1,32 @@
+{%- comment -%}
+  Join Us: buttons that open an email to the lab address in _config.yml, with
+  the subject line and a short outline of what to include already filled in.
+  Students attach their resume or CV to the email themselves.
+{%- endcomment -%}
+{%- capture body_rest -%}
+Year in school and expected graduation:
+Cumulative GPA:
+Relevant coursework:
+Why I am interested in the lab, and any research experience I have:
+
+(My resume or CV is attached.)
+{%- endcapture -%}
+{%- capture ra_text -%}
+Name:
+I am interested in: A research assistantship
+{{ body_rest }}
+{%- endcapture -%}
+{%- capture grad_text -%}
+Name:
+I am interested in: Graduate study in the lab
+{{ body_rest }}
+{%- endcapture -%}
+{%- assign ra_body = ra_text | url_encode | replace: "+", "%20" | replace: "%0A", "%0D%0A" -%}
+{%- assign grad_body = grad_text | url_encode | replace: "+", "%20" | replace: "%0A", "%0D%0A" -%}
+{%- assign ra_subject = "MAC Lab inquiry: research assistantship" | url_encode | replace: "+", "%20" -%}
+{%- assign grad_subject = "MAC Lab inquiry: graduate study" | url_encode | replace: "+", "%20" -%}
+<p class="button-row apply-buttons">
+  <a class="button" href="mailto:{{ site.email }}?subject={{ ra_subject }}&amp;body={{ ra_body }}">Email about a research assistantship</a>
+  <a class="button" href="mailto:{{ site.email }}?subject={{ grad_subject }}&amp;body={{ grad_body }}">Email about graduate study</a>
+</p>
+<p class="apply-note">Each button opens a new email with the subject line and an outline filled in. If nothing opens, write to <a href="mailto:{{ site.email }}">{{ site.email }}</a> from any email account.</p>

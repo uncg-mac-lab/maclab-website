@@ -18,8 +18,7 @@ icon, then "Commit changes"). The live site updates about a minute later.
 | Banner, lab mark, research icons | `assets/img/` (`banner-waves.svg`, `lab-mark.svg`, `icons/`) |
 | Research page (text, figures, selected publications) | `research.html` (figures in `assets/img/research/`; selected papers are tagged `featured:` in `_data/publications.yml`) |
 | Join Us page | `join.md` |
-| Join Us inquiry form (fields, labels, hints) | `_includes/inquiry-form.html` |
-| Page students see after sending the form | `join-thanks.md` |
+| Join Us email buttons (subject lines and the outline filled into the email) | `_includes/apply-email.html` |
 | Colors and layout | `assets/css/style.css` |
 
 Content was imported from the previous Wix site (uncgmaclab.com) on
@@ -45,14 +44,15 @@ records, under **Manage DNS Records** in Wix, point to GitHub:
 The custom domain (www.uncgmaclab.com) is entered in **Settings → Pages**,
 which stores it in the `CNAME` file. Do not delete that file.
 
-## The Join Us inquiry form
+## How students apply (Join Us page)
 
-Students fill in their details, write a message, and upload a resume or CV.
-[FormSubmit](https://formsubmit.co/), a free form service, emails each message
-to the address in `_config.yml` with the file attached. The first message sent
-through the live form triggers an activation email from FormSubmit; click its
-link once, and later messages are delivered. Until then, nothing reaches your
-inbox. Settings are under `inquiry_form_id` in `_config.yml`.
+The Join Us page lists what to include and asks students to email the address
+in `_config.yml` (`email:`) with their resume or CV attached. Its two buttons
+open a new email with the subject line ("MAC Lab inquiry: research
+assistantship" or "MAC Lab inquiry: graduate study") and a short outline
+already filled in. There is no form service, so messages arrive like any other
+email. (The site used a FormSubmit upload form until December 2026; it was
+removed because submissions did not go through reliably.)
 
 ## Previewing locally (optional)
 
