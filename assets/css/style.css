@@ -983,3 +983,122 @@ img {
     margin-top: 0.25rem;
   }
 }
+
+/* ---------- Research page: themes with figures ----------
+   Each theme: heading, then text beside its figures (sides alternate),
+   then "Selected publications". */
+.theme {
+  padding-bottom: 1.5rem;
+}
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.theme-reverse .theme-grid {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+}
+
+.theme-reverse .theme-figures {
+  order: -1;
+}
+
+.theme-text > p:first-child {
+  margin-top: 0;
+}
+
+.theme-text h3 {
+  font-size: 1.15rem;
+  margin: 1.6rem 0 0.35rem;
+}
+
+.theme-figures {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* A theme with a single figure keeps it in view while the text scrolls. */
+.theme-figures:has(> .theme-figure:only-child) {
+  position: sticky;
+  top: 1.5rem;
+}
+
+.theme-figure {
+  margin: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+
+.theme-figure img,
+.theme-figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.theme-figure figcaption {
+  margin-top: 0.75rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.selected-pubs {
+  margin-top: 2rem;
+  background: var(--bg-alt);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem 1rem;
+}
+
+.selected-pubs h3 {
+  margin: 0 0 0.6rem;
+}
+
+.selected-pubs .pub-mini {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2rem;
+}
+
+.selected-pubs .pub-mini li,
+.selected-pubs .pub-mini li:first-child {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.selected-pubs .more-link {
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .theme-grid,
+  .theme-reverse .theme-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  /* On narrow screens each figure becomes its own row: most go above the
+     text, and any marked figure-after-text goes below it. */
+  .theme-figures,
+  .theme-figures:has(> .theme-figure:only-child) {
+    display: contents;
+  }
+
+  .theme-figure {
+    order: -1;
+  }
+
+  .theme-figure.figure-after-text {
+    order: 1;
+  }
+
+  .selected-pubs .pub-mini {
+    grid-template-columns: 1fr;
+  }
+}

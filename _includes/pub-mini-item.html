@@ -1,0 +1,12 @@
+{% assign pub = include.pub %}
+{% if pub.pdf %}
+  {% assign title_url = pub.pdf | prepend: '/assets/pdf/' | relative_url %}
+{% elsif pub.doi %}
+  {% assign title_url = pub.doi | prepend: 'https://doi.org/' %}
+{% else %}
+  {% assign title_url = pub.link %}
+{% endif %}
+<li>
+  {% if title_url %}<a class="pub-mini-title" href="{{ title_url }}">{{ pub.title }}</a>{% else %}<span class="pub-mini-title">{{ pub.title }}</span>{% endif %}
+  <span class="pub-mini-meta">{{ pub.authors }} ({{ pub.year }}). <em>{{ pub.venue | split: ". Advance" | first }}</em></span>
+</li>

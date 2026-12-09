@@ -1,0 +1,43 @@
+<svg class="diagram" viewBox="0 0 520 310" role="img" aria-labelledby="dlr-title dlr-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="dlr-title">Dual-list free recall</title>
+  <desc id="dlr-desc">People study List 1 and then List 2, and are then asked to recall only List 1. The more recent List 2 pulls retrieval toward it. Reinstating the context of List 1 before searching memory guides retrieval back to the earlier list.</desc>
+  <defs>
+    <marker id="dlr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#C98A00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="dlr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#7A8697" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="dlr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#0F2044" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+
+  <path d="M430 92 C430 30 330 22 260 22 C190 22 85 22 85 66" fill="none" stroke="#C98A00" stroke-width="2.5" marker-end="url(#dlr-gold)"/>
+  <text x="262" y="15" text-anchor="middle" font-size="17" font-weight="600" fill="#8A5E00">Reinstate the List 1 context</text>
+
+  <rect x="20" y="70" width="130" height="140" rx="6" fill="#F3F5F8" stroke="#0F2044" stroke-width="1.5"/>
+  <text x="85" y="95" text-anchor="middle" font-size="19" font-weight="700" fill="#0F2044">List 1</text>
+  <rect x="36" y="108" width="98" height="26" rx="4" fill="#FFFFFF" stroke="#C9D4E3"/>
+  <text x="85" y="126" text-anchor="middle" font-size="17" fill="#1C2533">lamp</text>
+  <rect x="36" y="140" width="98" height="26" rx="4" fill="#FFFFFF" stroke="#C9D4E3"/>
+  <text x="85" y="158" text-anchor="middle" font-size="17" fill="#1C2533">river</text>
+  <rect x="36" y="172" width="98" height="26" rx="4" fill="#FFFFFF" stroke="#C9D4E3"/>
+  <text x="85" y="190" text-anchor="middle" font-size="17" fill="#1C2533">coin</text>
+
+  <rect x="195" y="70" width="130" height="140" rx="6" fill="#F3F5F8" stroke="#0F2044" stroke-width="1.5"/>
+  <text x="260" y="95" text-anchor="middle" font-size="19" font-weight="700" fill="#0F2044">List 2</text>
+  <rect x="211" y="108" width="98" height="26" rx="4" fill="#FFFFFF" stroke="#C9D4E3"/>
+  <text x="260" y="126" text-anchor="middle" font-size="17" fill="#1C2533">desk</text>
+  <rect x="211" y="140" width="98" height="26" rx="4" fill="#FFFFFF" stroke="#C9D4E3"/>
+  <text x="260" y="158" text-anchor="middle" font-size="17" fill="#1C2533">cloud</text>
+  <rect x="211" y="172" width="98" height="26" rx="4" fill="#FFFFFF" stroke="#C9D4E3"/>
+  <text x="260" y="190" text-anchor="middle" font-size="17" fill="#1C2533">ring</text>
+
+  <rect x="370" y="92" width="130" height="76" rx="6" fill="#FFB71B" stroke="#0F2044" stroke-width="1.5"/>
+  <text x="435" y="124" text-anchor="middle" font-size="19" font-weight="700" fill="#0F2044">Recall</text>
+  <text x="435" y="146" text-anchor="middle" font-size="18" fill="#0F2044">List 1 only</text>
+
+  <path d="M420 170 C414 228 300 232 272 214" fill="none" stroke="#7A8697" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#dlr-gray)"/>
+  <text x="380" y="246" text-anchor="middle" font-size="16" fill="#55606E">Pull of the recent list</text>
+
+  <line x1="20" y1="266" x2="498" y2="266" stroke="#0F2044" stroke-width="1.5" marker-end="url(#dlr-navy)"/>
+  <text x="85" y="288" text-anchor="middle" font-size="17" fill="#55606E">Study</text>
+  <text x="260" y="288" text-anchor="middle" font-size="17" fill="#55606E">Study</text>
+  <text x="435" y="288" text-anchor="middle" font-size="17" fill="#55606E">Test</text>
+  <text x="498" y="306" text-anchor="end" font-size="15" fill="#7A8697">Time</text>
+</svg>

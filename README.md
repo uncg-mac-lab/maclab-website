@@ -14,9 +14,10 @@ icon, then "Commit changes"). The live site updates about a minute later.
 | Lab members | `_data/people.yml` (photos go in `assets/img/people/`) |
 | Publications | `_data/publications.yml` (PDFs go in `assets/pdf/`) |
 | News (home page shows the newest 5) | `_data/news.yml`, newest at the top |
-| Home page text (intro, research blurbs, picture caption) | the top of `index.html` |
-| Home page drawings | `assets/img/scenes/` (two SVG files) |
-| Research, Join Us pages | `research.md`, `join.md` |
+| Home page text (headline, intro, research blurbs) | the top of `index.html` |
+| Banner, lab mark, research icons | `assets/img/` (`banner-waves.svg`, `lab-mark.svg`, `icons/`) |
+| Research page (text, figures, selected publications) | `research.html` (figures in `assets/img/research/`; selected papers are tagged `featured:` in `_data/publications.yml`) |
+| Join Us page | `join.md` |
 | Join Us inquiry form (fields, labels, hints) | `_includes/inquiry-form.html` |
 | Page students see after sending the form | `join-thanks.md` |
 | Colors and layout | `assets/css/style.css` |

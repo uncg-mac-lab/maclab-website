@@ -10,6 +10,9 @@
 #   osf:   OSF project page
 #   data:  data set link (optional)
 #   note:  shown after the citation, e.g. an award (optional)
+#   featured: lists the paper under "Selected publications" for a theme on the
+#          Research page: [updating], [discrimination] or [differences]
+#          (a paper can be in more than one, e.g. [updating, differences])
 
 - year: 2026
   authors: Goldman, A. C., Leonard, A. M., Kemp, P. L., & Wahlheim, C. N.
@@ -78,6 +81,7 @@
   osf: https://osf.io/79ney/overview
 
 - year: 2026
+  featured: [discrimination]
   authors: Wahlheim, C. N., Dobbins, I. G. & Wellons, B. M.
   title: Mnemonic discrimination language evinces recollection rejection of similar lures
   venue: 'Journal of Experimental Psychology: Learning, Memory, and Cognition, 52(8), 1328–1347'
@@ -87,6 +91,7 @@
   osf: https://osf.io/g5t9a/
 
 - year: 2026
+  featured: [discrimination]
   authors: Parks, C. M., Yonelinas, A. P., & Wahlheim, C. N.
   title: Towards a unified theory of false memory for similar episodes
   venue: Psychonomic Bulletin & Review, 33(2), Article 88
@@ -106,6 +111,7 @@
   osf: https://osf.io/jfvea/
 
 - year: 2025
+  featured: [updating]
   authors: Wahlheim, C. N., & Zacks, J. M.
   title: Memory updating and the structure of event representations
   venue: Trends in Cognitive Sciences, 29(4), 380–392
@@ -155,6 +161,7 @@
   osf: https://osf.io/vqwtu/
 
 - year: 2024
+  featured: [discrimination]
   authors: Wahlheim, C. N., Garlitch, S. M., Mohamed, R. M., & Weidler, B. J.
   title: Associations among attentional state, retrieval quality, and mnemonic discrimination
   venue: Journal of Memory and Language, 139, Article 104554
@@ -193,6 +200,7 @@
   osf:
 
 - year: 2024
+  featured: [differences]
   authors: Healey, M. K., & Wahlheim, C. N.
   title: 'PEPPR: A post-encoding pre-production reinstatement model of dual-list free recall'
   venue: Memory & Cognition, 52(1), 163–181
@@ -202,6 +210,7 @@
   osf: https://osf.io/kd9c5/
 
 - year: 2023
+  featured: [updating]
   authors: Kemp, P. L., Loaiza, V. M., & Wahlheim, C. N.
   title: Testing can enhance episodic memory updating in younger and older adults
   venue: Psychology and Aging, 38(7), 656–669
@@ -267,6 +276,7 @@
   osf: https://osf.io/vyzuf/
 
 - year: 2023
+  featured: [differences]
   authors: Garlitch, S. M., Richmond, L. L., Ball, B. H., & Wahlheim, C. N.
   title: Adult age differences in subjective context retrieval in dual-list free recall
   venue: Memory, 31(2), 218–233
@@ -296,6 +306,7 @@
   osf: https://osf.io/xnvrj/
 
 - year: 2022
+  featured: [updating]
   authors: Wahlheim, C. N., Eisenberg, M. L., Stawarczyk, D., & Zacks, J. M.
   title: 'Understanding everyday events: Predictive-looking errors drive memory updating'
   venue: Psychological Science, 33(5), 765–781
@@ -316,6 +327,7 @@
   osf: https://doi.org/10.17605/OSF.IO/D6B8M
 
 - year: 2022
+  featured: [discrimination]
   authors: Wahlheim, C. N., Christensen, A. P., Reagh, Z. M., & Cassidy, B. S.
   title: 'Intrinsic functional connectivity in the default mode network predicts mnemonic
     discrimination: A connectome-based modeling approach'
@@ -365,6 +377,7 @@
   osf: https://osf.io/v3dqg/
 
 - year: 2020
+  featured: [updating]
   authors: Wahlheim, C. N., Alexander, T. R., & Peske, C. D.
   title: Reminders of everyday misinformation statements can enhance memory for and beliefs
     in corrections of those statements in the short-term
@@ -415,6 +428,7 @@
   osf: https://osf.io/ps87g/files/
 
 - year: 2020
+  featured: [differences]
   authors: Wahlheim, C. N., & Garlitch, S. M.
   title: Adult age differences in the use of temporal and semantic context in dual-list free
     recall
@@ -425,6 +439,7 @@
   osf: https://osf.io/qrn69/
 
 - year: 2019
+  featured: [differences]
   authors: Wahlheim, C. N., Alexander, T. R., & Kane, M. J.
   title: 'Interpolated retrieval effects on list isolation: Individual differences in working
     memory capacity'

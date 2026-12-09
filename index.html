@@ -69,19 +69,7 @@ areas:
   <div class="recent-pubs" aria-labelledby="pubs-heading">
     <h2 id="pubs-heading" class="section-heading">Recent publications</h2>
     <ul class="pub-mini">
-      {% for pub in site.data.publications limit: 3 %}
-      {% if pub.pdf %}
-        {% assign title_url = pub.pdf | prepend: '/assets/pdf/' | relative_url %}
-      {% elsif pub.doi %}
-        {% assign title_url = pub.doi | prepend: 'https://doi.org/' %}
-      {% else %}
-        {% assign title_url = pub.link %}
-      {% endif %}
-      <li>
-        {% if title_url %}<a class="pub-mini-title" href="{{ title_url }}">{{ pub.title }}</a>{% else %}<span class="pub-mini-title">{{ pub.title }}</span>{% endif %}
-        <span class="pub-mini-meta">{{ pub.authors }} ({{ pub.year }}). <em>{{ pub.venue | split: "." | first }}</em></span>
-      </li>
-      {% endfor %}
+      {% for pub in site.data.publications limit: 3 %}{% include pub-mini-item.html pub=pub %}{% endfor %}
     </ul>
     <p class="more-link"><a href="{{ '/publications/' | relative_url }}">All publications &rarr;</a></p>
   </div>

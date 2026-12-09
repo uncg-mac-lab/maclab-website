@@ -1,0 +1,11 @@
+{% comment %} Papers tagged "featured: [theme]" in _data/publications.yml. {% endcomment %}
+{% assign pubs = site.data.publications | where_exp: "p", "p.featured contains include.theme" %}
+{% if pubs.size > 0 %}
+<div class="selected-pubs">
+  <h3>Selected publications</h3>
+  <ul class="pub-mini">
+    {% for pub in pubs %}{% include pub-mini-item.html pub=pub %}{% endfor %}
+  </ul>
+  <p class="more-link"><a href="{{ '/publications/' | relative_url }}">All publications &rarr;</a></p>
+</div>
+{% endif %}
