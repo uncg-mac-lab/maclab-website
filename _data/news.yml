@@ -10,10 +10,12 @@
 #          assets/img/news/, e.g. 2026-smith-defense.jpg (about 900 px on the
 #          long side is plenty).
 #   image_alt: a short description of the photo for screen readers, in quotes.
-#   image2, image2_alt: optional second photo, shown below the first.
-#   gallery: optional slideshow, used instead of image. List each photo with
-#          "- image:" and "alt:" (and an optional "caption:" shown under it),
-#          as in the Psychonomics items below. The first photo shows first.
+#   gallery: for two or more photos, a slideshow used instead of image. List
+#          each photo with "- image:" and "alt:" (and an optional "caption:"
+#          shown under it), as in the Psychonomics items below. The first
+#          photo shows first.
+#   Every photo appears in the same size square frame, shown whole (never
+#   cropped), so tall and wide photos come out about the same size.
 
 - date: November 2026
   title: MAC Lab Showcases Its Research at Psychonomics in San Diego
@@ -152,10 +154,11 @@
 
 - date: Spring 2024
   title: There's a New Doctor in the House!
-  image: 2024-kemp-dissertation-1.jpg
-  image_alt: "Paige Kemp beside the title slide of her dissertation defense"
-  image2: 2024-kemp-dissertation-2.jpg
-  image2_alt: "Dr. Kemp and Dr. Wahlheim in doctoral regalia"
+  gallery:
+    - image: 2024-kemp-dissertation-1.jpg
+      alt: "Paige Kemp beside the title slide of her dissertation defense"
+    - image: 2024-kemp-dissertation-2.jpg
+      alt: "Dr. Kemp and Dr. Wahlheim in doctoral regalia"
   text: Congratulations to newly-minted Dr. Paige Kemp for her successful dissertation defense!
     Dr. Kemp presented her timely research on the cognitive mechanisms underlying corrections
     of fake news. We are excited to see what the future has in store!
@@ -250,10 +253,11 @@
 
 - date: May 2021
   title: Undergraduate Research Assistants Pursue Graduate Degree
-  image: 2021-brower-graduates.jpg
-  image_alt: "Portrait of Danni Brower"
-  image2: 2021-barnes-graduates.jpg
-  image2_alt: "Zachery Barnes wearing a graduation medal"
+  gallery:
+    - image: 2021-brower-graduates.jpg
+      alt: "Portrait of Danni Brower"
+    - image: 2021-barnes-graduates.jpg
+      alt: "Zachery Barnes wearing a graduation medal"
   text: |-
     Danni Brower, an undergraduate research assistant and honors student, has graduated with her Bachelor of Science in Psychology.
 
@@ -338,12 +342,13 @@
 
 - date: September 2020
   title: Graduate Students Deliver at Graduate Research Colloquium
-  image: 2020-colloquium-kemp.jpg
-  image_alt: "Paige Kemp presenting her results over Zoom"
-  image2: 2020-colloquium-smith.jpg
-  image2_alt: "Sydney Smith presenting her results over Zoom"
+  gallery:
+    - image: 2020-colloquium-kemp.jpg
+      alt: "Paige Kemp presenting her results over Zoom"
+    - image: 2020-colloquium-smith.jpg
+      alt: "Sydney Smith presenting her results over Zoom"
   text: |-
-    MAC Lab graduate students Paige Kemp (above) and Sydney Smith (below) presented their first year projects via Zoom at the annual Graduate Research Colloquium hosted by the UNCG Psychology Department. Paige presented her project "Adult age differences in the forward testing effect." Sydney presented her project, "The Spacing Effect and Retroactive Effects of Memory: the role of recollecting and remembering change." Both talks were engaging and very well received by our local research community.
+    MAC Lab graduate students Paige Kemp (first photo) and Sydney Smith (second photo) presented their first year projects via Zoom at the annual Graduate Research Colloquium hosted by the UNCG Psychology Department. Paige presented her project "Adult age differences in the forward testing effect." Sydney presented her project, "The Spacing Effect and Retroactive Effects of Memory: the role of recollecting and remembering change." Both talks were engaging and very well received by our local research community.
 
     Nice work Paige and Sydney!
 
@@ -388,10 +393,11 @@
 
 - date: September 2018
   title: Graduate Students Deliver at Graduate Research Colloquium
-  image: 2018-colloquium-cody.jpg
-  image_alt: "Sydney Cody presenting her first-year project"
-  image2: 2018-colloquium-alexander.jpg
-  image2_alt: "Tim Alexander presenting his first-year project"
+  gallery:
+    - image: 2018-colloquium-cody.jpg
+      alt: "Sydney Cody presenting her first-year project"
+    - image: 2018-colloquium-alexander.jpg
+      alt: "Tim Alexander presenting his first-year project"
   text: |-
     MAC Lab graduate students Sydney Cody and Tim Alexander presented their first year projects at the annual Graduate Research Colloquium hosted by the UNCG Psychology Department. Sydney presented her work on the roles of detecting and recollecting change in retroactive effects of memory for older and younger adults. Tim presented his work on the roles of detecting and recollecting change in the continued influence of misinformation from fake news. Both talks were engaging and very well received by our local research community.
 
