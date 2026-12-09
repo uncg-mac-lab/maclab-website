@@ -368,6 +368,7 @@ img {
   border: 0;
   color: var(--text);
   letter-spacing: -0.015em;
+  text-wrap: balance;
 }
 
 .headline .accent {
