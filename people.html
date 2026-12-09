@@ -49,8 +49,9 @@ alumni_lists:
   <ul class="alumni-list">
     {% for a in grads %}
     <li>
-      <p class="alumni-name"><strong>{{ a.name }}</strong>, {{ list.degree }}, {{ a.year }}</p>
+      <p class="alumni-name"><strong>{{ a.name }}</strong>, {{ list.degree }}, {{ a.year }}{% if a.thesis_title %}; M.A., {{ a.thesis_year }}{% endif %}</p>
       <p class="alumni-work">{{ list.work }}: {% if a.url %}<a href="{{ a.url }}"><cite>{{ a.title }}</cite></a>{% else %}<cite>{{ a.title }}</cite>{% endif %}</p>
+      {% if a.thesis_title %}<p class="alumni-work">Thesis: {% if a.thesis_url %}<a href="{{ a.thesis_url }}"><cite>{{ a.thesis_title }}</cite></a>{% else %}<cite>{{ a.thesis_title }}</cite>{% endif %}</p>{% endif %}
     </li>
     {% endfor %}
   </ul>
