@@ -6,23 +6,36 @@
 #   text:  optional. Use Markdown for links: [link text](https://...).
 #          For several paragraphs, start with "text: |" and leave a blank line
 #          between paragraphs.
+#   image: optional photo shown beside the item on the News page: a file name in
+#          assets/img/news/, e.g. 2026-smith-defense.jpg (about 900 px on the
+#          long side is plenty).
+#   image_alt: a short description of the photo for screen readers, in quotes.
+#   image2, image2_alt: optional second photo, shown below the first.
 
 - date: November 2026
   title: MAC Lab Showcases Its Research at Psychonomics in San Diego
+  image: 2026-psychonomics-san-diego.jpg
+  image_alt: "Bayley Wellons beside her poster at Psychonomics in San Diego"
 
 - date: November 5, 2026
   title: Another Graduate Student Defends Master's Thesis
+  image: 2026-cox-masters-thesis.jpg
+  image_alt: "Samuel Cox and his thesis committee in front of his title slide"
   text: Doctoral student, Samuel Cox, defended his Master's thesis characterizing sustained
     attention and recognition memory in healthy younger and older adults.
 
 - date: August 27, 2026
   title: Graduate Student Defends Master's Thesis
+  image: 2026-wellons-masters-thesis.jpg
+  image_alt: "Bayley Wellons and her thesis committee in front of her title slide"
   text: Doctoral student, Bayley Wellons, defended her Master's thesis characterizing the
     dynamics of pupillary responses to memory-based predictions of sequences and their associations
     with episodic memory updating.
 
 - date: May 7, 2026
   title: Master's Student Graduates
+  image: 2026-goldman-graduates.jpg
+  image_alt: "Aaron Goldman and Dr. Wahlheim in graduation regalia"
   text: After 5 years in the MAC Lab as both an undergraduate and graduate student, Aaron
     Goldman (pictured left) graduated with his Master's degree in Experimental Psychology.
     Aaron's thesis examined the relationships among personal partisanship, the political affiliations
@@ -34,6 +47,8 @@
 
 - date: April 8, 2026
   title: URCA Recipient Presents at Thomas Undergraduate Research Expo
+  image: 2026-leonard-thomas-expo.jpg
+  image_alt: "Ashley Leonard beside her poster at the Thomas Undergraduate Research Expo"
   text: Undergraduate lab member Ashley Leonard presented her URCA-supported research on how
     corrections of false information affect memory and belief accuracy in healthy younger
     and older adults. Ashley will be joining the University of North Carolina at Chapel Hill
@@ -42,12 +57,18 @@
 
 - date: November 2025
   title: MAC Lab Showcases Its Research at Psychonomics in Denver
+  image: 2025-psychonomics-denver.jpg
+  image_alt: "A lab member talks with a visitor at a MAC Lab poster at Psychonomics in Denver"
 
 - date: September 2025
   title: MAC Lab Represents at UNCG Psychology Graduate Research Colloquium
+  image: 2025-graduate-research-colloquium.jpg
+  image_alt: "A MAC Lab talk on the auditorium screen at the Graduate Research Colloquium"
 
 - date: September 26, 2025
   title: Graduate Student Wins Lindsey Award for Best First Author Paper
+  image: 2025-wellons-lindsey-award.jpg
+  image_alt: "Slide announcing Bayley Wellons as the Lindsey Award winner, with her award-winning article"
   text: Second-year graduate student Bayley Wellons won the Lindsey award, which was established
     to be awarded annually for a first-authored publication of research conducted at UNCG
     by a UNCG graduate student in Psychology. It was named in honor of Dr. John Lindsey, who
@@ -55,6 +76,8 @@
 
 - date: May 28, 2025
   title: Undergraduate Researcher Wins URCA
+  image: 2025-leonard-urca.jpg
+  image_alt: "Portrait of Ashley Leonard"
   text: Undergraduate lab member Ashley Leonard received an Undergraduate Research and Creative
     Activity award to support her participation in research on aging and corrections of everyday
     misinformation. The project period will extend throughout the 2025-2026 academic year
@@ -63,6 +86,8 @@
 
 - date: April 24-25, 2025
   title: MAC Lab Hosts Misinformation Research Workshop
+  image: 2025-misinformation-workshop.jpg
+  image_alt: "Workshop speakers and hosts standing together on the UNCG campus"
   text: 'NSF award #2224565 principal investigators Dr. Chris Wahlheim and Dr. Bob Wiley hosted
     a two-day talk series workshop event to inform the UNCG community about current issues
     in misinformation research. The event comprised talks from Dr. Ethan Porter, Dr. Lisa
@@ -72,15 +97,21 @@
 
 - date: November 2024
   title: MAC Lab Shows Up and Shows Out at Psychonomics in NYC
+  image: 2024-psychonomics-nyc.jpg
+  image_alt: "A lab member beside a MAC Lab poster at Psychonomics in New York"
 
 - date: September 2024
   title: Lab Director Wins Alumus of the Year Award from Illinois State University
+  image: 2024-wahlheim-alumni-award.jpg
+  image_alt: "Dr. Wahlheim holding his award plaque, with Dr. Dawn McBride"
   text: Lab director, Dr. Chris Wahlheim, received the 2024 Alumus of the Year Award (Early
     Career) from the Psychology Department at Illinois State University. He is pictured here
     with his undergraduate and graduate faculty mentor Dr. Dawn McBride.
 
 - date: August 2024
   title: Lab Receives NSF Funding to Examine Neural Mechanisms of Memory
+  image: nsf-logo.png
+  image_alt: "National Science Foundation logo"
   text: |-
     In another huge win for the lab, the National Science Foundation has awarded Co-Principal Investigators Dr. Wahlheim and [Dr. Kelly Giovanello](https://cogneuromemlab.web.unc.edu/people/) two years of funding to investigate the roles of the DG and CA3 hippocampal subfields in mnemonic discrimination. The award abstract is located [here](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2434948&HistoricalAwards=false).
 
@@ -88,12 +119,18 @@
 
 - date: Spring 2024
   title: There's a New Doctor in the House!
+  image: 2024-kemp-dissertation-1.jpg
+  image_alt: "Paige Kemp beside the title slide of her dissertation defense"
+  image2: 2024-kemp-dissertation-2.jpg
+  image2_alt: "Dr. Kemp and Dr. Wahlheim in doctoral regalia"
   text: Congratulations to newly-minted Dr. Paige Kemp for her successful dissertation defense!
     Dr. Kemp presented her timely research on the cognitive mechanisms underlying corrections
     of fake news. We are excited to see what the future has in store!
 
 - date: Summer 2023
   title: Lab Director Elected to Memory Disorders Research Society
+  image: 2023-mdrs.jpg
+  image_alt: "Illustration of a brain"
   text: Congratulations to Dr. Wahlheim for being elected to the Memory Disorders Research
     Society (MDRS). MDRS is a by-invitation-only professional society dedicated to the study
     of memory. Members engage in basic and clinical research into how memory works and why
@@ -102,6 +139,8 @@
 
 - date: Fall 2022
   title: Undergraduate URCA & NSF Grant Recipient
+  image: 2022-goldman-urca-nsf.jpg
+  image_alt: "Portrait of Aaron Goldman"
   text: |-
     Congratulations to undergraduate research assistant Aaron Goldman on receiving a URCA grant from UNCG's Undergraduate Research, Scholarship, and Creativity Office (URSCO) as well as a supplement from the National Science Foundation. Both of these grants will support his continued research in the areas of fake news corrections and source credibility. Aaron is grateful for this incredible opportunity and is excited to further contribute to this important work.
 
@@ -109,6 +148,8 @@
 
 - date: August 2022
   title: Graduate Student Receives Elizabeth Duffy Award
+  image: 2022-kemp-duffy-award.jpg
+  image_alt: "Portrait of Paige Kemp"
   text: |-
     Huge congratulations to graduate student, Paige Kemp on winning the Psychology Department Elizabeth Duffy Award. This award is named in honor of Dr. Elizabeth Duffy, former department faculty member, and leader in the field of physiological psychology, and recognizes exceptional scholastic and research accomplishments of female graduate students.
 
@@ -116,6 +157,8 @@
 
 - date: August 2022
   title: Lab Receives NSF Funding to Research Fake News Corrections
+  image: nsf-logo.png
+  image_alt: "National Science Foundation logo"
   text: |-
     In a huge win for the lab, the National Science Foundation has awarded Principal Investigator Dr. Wahlheim and Co-Investigators [Dr. Robert Wiley](https://writingbrain.blog/home/cnsl/) and [Dr. Andrew Engelhardt](http://www.amengelhardt.com/) three years of funding to investigate when and from whom fake news reminders improve memory and belief accuracy. The award abstract is located [here](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2224565&HistoricalAwards=false).
 
@@ -123,6 +166,8 @@
 
 - date: March 2022
   title: Lab PI Earns Tenure and Promotion to Associate Professor
+  image: 2022-wahlheim-tenure.jpg
+  image_alt: "Dr. Wahlheim celebrating on a beach"
   text: Congratulations to Dr. Wahlheim on achieving tenure and promotion to Associate Professor.
     This is a well-deserved accomplishment recognizing his commitment to excellence in research,
     teaching, and service. Dr. Wahlheim is grateful for the support from his students, collaborators,
@@ -130,6 +175,8 @@
 
 - date: March 2022
   title: Graduate Student Defends Dissertation and Becomes Assistant Professor
+  image: 2022-garlitch-dissertation.jpg
+  image_alt: "Sydney Garlitch beside the title slide of her dissertation defense"
   text: |-
     Congratulations to graduate student, Sydney Garlitch on her successful dissertation defense. Her dissertation summarized a collection of three empirical studies on associations among aging, attention, and episodic memory updating.
 
@@ -141,6 +188,8 @@
 
 - date: March 2022
   title: Graduate Student Wins Best Master's Thesis Award
+  image: 2022-kemp-thesis-award.jpg
+  image_alt: "Portrait of Paige Kemp"
   text: |-
     Well done to graduate student, Paige Kemp on winning the George and Beatrice Goldman Fisher Gerontology Master's Thesis Award for "Adult Age Differences In The Forward Testing Effect."
 
@@ -148,6 +197,8 @@
 
 - date: September 2021
   title: MAC Lab Work Recognized by UNCG Research Magazine
+  image: 2021-uncg-research-magazine.jpg
+  image_alt: "Dr. Wahlheim in a suit and tie, from the UNCG Research Magazine feature"
   text: |-
     Dr. Wahlheim's research on correcting fake news has been featured in UNCG's Research Magazine. The Fall 2021 magazine spotlights a recent publication by Dr. Wahlheim and Timothy Alexander, a former graduate student, that focuses on how reminders of fake news can improve memory and beliefs for corrected misinformation. For more information on the featured article [click here](https://researchmagazine.uncg.edu/fall-2021/in-the-news/).
 
@@ -157,6 +208,8 @@
 
 - date: May 2021
   title: Graduate Student Earns Master's Degree
+  image: 2021-smith-masters.jpg
+  image_alt: "Portrait of Sydney Smith"
   text: |-
     Sydney Smith graduated this Spring with an M.A. in Experimental Psychology. Her thesis project, "Spacing by retention interval interactions in retroactive effects of memory: The role of detecting and remembering change," was well received by her committee. Congratulations, Sydney!
 
@@ -164,6 +217,10 @@
 
 - date: May 2021
   title: Undergraduate Research Assistants Pursue Graduate Degree
+  image: 2021-brower-graduates.jpg
+  image_alt: "Portrait of Danni Brower"
+  image2: 2021-barnes-graduates.jpg
+  image2_alt: "Zachery Barnes wearing a graduation medal"
   text: |-
     Danni Brower, an undergraduate research assistant and honors student, has graduated with her Bachelor of Science in Psychology.
 
@@ -175,6 +232,8 @@
 
 - date: May 2021
   title: Former Research Assistant Pursues Ph.D.
+  image: 2021-thinzar-phd.jpg
+  image_alt: "Crystal Thinzar in cap and gown, holding flowers"
   text: Former undergraduate research assistant and honors student, Crystal Thinzar, has enrolled
     in the doctoral program in Clinical Psychology here at the University of North Carolina
     at Greensboro. We are thrilled that she will remain here and are so proud of her achievement.
@@ -182,6 +241,8 @@
 
 - date: April 2021
   title: MAC Lab Principal Investigator Wins Professorship Award
+  image: 2021-wahlheim-professorship.jpg
+  image_alt: "Portrait of Dr. Wahlheim"
   text: Congratulations to Dr. Wahlheim on winning the Candace Bernard and Robert Glickman
     Dean's Professorship for 2021-2022. This professorship is awarded by the College of Arts
     and Sciences to assistant professors who with outstanding scholarly accomplishments, a
@@ -189,6 +250,8 @@
 
 - date: April 2021
   title: Graduate Student Defends Master's Thesis
+  image: 2021-kemp-masters-thesis.jpg
+  image_alt: "Portrait of Paige Kemp"
   text: Congratulations to our graduate student, Paige Kemp on the successful defense of her
     master's thesis, "Adult Age Differences in the Forward Testing Effect." Her project investigated
     how testing previously learned information can enhance subsequent learning by promoting
@@ -198,6 +261,8 @@
 
 - date: April 2021
   title: MAC Lab Principal Investigator Wins Mentorship Award
+  image: 2021-wahlheim-mentor-award.jpg
+  image_alt: "Portrait of Dr. Wahlheim"
   text: Congratulations to our principal investigator, Dr. Christopher Wahlheim, on winning
     the Thomas Undergraduate Research Mentor Award. The Undergraduate Research, Scholarship
     and Creativity Office at UNCG established this award as a way to honor faculty members
@@ -210,6 +275,8 @@
 
 - date: October 2020
   title: MAC Lab Work Recognized by Forbes & Other Top News Outlets
+  image: 2020-fake-news-coverage.jpg
+  image_alt: "The words Fake News over a world map"
   text: The newly published article by our very own Christopher Wahlheim, Ph.D., Timothy Alexander,
     M.A., and Carson Peske, has been recognized by major news outlets, such as Forbes and
     Science Daily. The article describes how sometimes reminding people of fake news can improve
@@ -217,6 +284,8 @@
 
 - date: October 2020
   title: MAC Lab Alumna Pursues Passion for Research
+  image: 2020-thinzar-circle-lab.jpg
+  image_alt: "Portrait of Crystal Thinzar"
   text: Ei (Crystal) Thinzar, an alumna of the MAC Lab, recently secured a full-time research
     position at UNC Chapel Hill where she will be serving as a lab manager for the Child Imaging
     Research on Cognition and Life Experiences (CIRCLE) Lab. The CIRCLE Lab is a research
@@ -226,6 +295,8 @@
 
 - date: September 2020
   title: Graduate Student Wins Best Article Award
+  image: 2020-garlitch-best-article.jpg
+  image_alt: "Psychonomic Society graphic announcing Sydney Garlitch's 2020 Best Article Award in Memory & Cognition"
   text: Sydney Garlitch, a fourth year graduate student in the MAC Lab at UNCG, won the Psychonomic
     Society's Best Article Award for her paper, "The role of attentional fluctuation during
     study in recollecting episodic changes at test". This prestigious award honors individuals
@@ -234,6 +305,10 @@
 
 - date: September 2020
   title: Graduate Students Deliver at Graduate Research Colloquium
+  image: 2020-colloquium-kemp.jpg
+  image_alt: "Paige Kemp presenting her results over Zoom"
+  image2: 2020-colloquium-smith.jpg
+  image2_alt: "Sydney Smith presenting her results over Zoom"
   text: |-
     MAC Lab graduate students Paige Kemp (above) and Sydney Smith (below) presented their first year projects via Zoom at the annual Graduate Research Colloquium hosted by the UNCG Psychology Department. Paige presented her project "Adult age differences in the forward testing effect." Sydney presented her project, "The Spacing Effect and Retroactive Effects of Memory: the role of recollecting and remembering change." Both talks were engaging and very well received by our local research community.
 
@@ -241,6 +316,8 @@
 
 - date: May 2020
   title: Undergraduate Research and Creativity Award
+  image: 2020-thinzar-urca.jpg
+  image_alt: "Crystal Thinzar in a library atrium"
   text: 'Ei (Crystal) Thinzar, a recent graduate from UNC Greensboro, was a senior undergraduate
     research assistant in the Memory and Cognition Lab. During her time in our lab, she led
     and conducted an independent research project, Updating Episodic Memory: The Role of Encoding
@@ -254,6 +331,8 @@
 
 - date: August 2019
   title: Welcome New Graduate Students
+  image: 2019-new-graduate-students.jpg
+  image_alt: "Paige Kemp and Sydney Smith standing together outdoors"
   text: The MAC Lab welcomes two new graduate students to our lab this year, Paige Kemp (left)
     and Sydney Smith (right). Sydney began as an undergraduate research assistant in our lab
     in May 2018 and applied to the terminal masters program for experimental psychology after
@@ -266,6 +345,8 @@
 
 - date: May 2019
   title: Undergraduate Assistant Awarded MARC U-STAR Fellowship
+  image: 2019-brower-marc-ustar.jpg
+  image_alt: "Portrait of Danni Brower"
   text: Research assistant, Danni Brower, has been selected to be an undergraduate research
     fellow for The Maximizing Access to Research Careers (MARC) Undergraduate Student Training
     in Academic Research (U-STAR) program. This program supports underrepresented minorities
@@ -274,6 +355,10 @@
 
 - date: September 2018
   title: Graduate Students Deliver at Graduate Research Colloquium
+  image: 2018-colloquium-cody.jpg
+  image_alt: "Sydney Cody presenting her first-year project"
+  image2: 2018-colloquium-alexander.jpg
+  image2_alt: "Tim Alexander presenting his first-year project"
   text: |-
     MAC Lab graduate students Sydney Cody and Tim Alexander presented their first year projects at the annual Graduate Research Colloquium hosted by the UNCG Psychology Department. Sydney presented her work on the roles of detecting and recollecting change in retroactive effects of memory for older and younger adults. Tim presented his work on the roles of detecting and recollecting change in the continued influence of misinformation from fake news. Both talks were engaging and very well received by our local research community.
 
@@ -281,6 +366,8 @@
 
 - date: August 2018
   title: McNair Summer Research Experience
+  image: 2018-mcnair-bohannon.jpg
+  image_alt: "McKayla Bohannon"
   text: Over the summer, McKayla Bohannon completed a supervised research experience in the
     MAC Lab as part of the UNCG McNair Scholars Program. The McNair program, which is funded
     by the U.S. Department of Education, is designed to prepare undergraduate students from
@@ -295,6 +382,8 @@
 
 - date: August 2018
   title: Undergraduate Researcher Wins URCA
+  image: 2018-infante-arismendi-urca.jpg
+  image_alt: "Caroline Infante Arismendi on the UNCG campus"
   text: Caroline Infante Arismendi, an undergraduate researcher in the MAC Lab, has been awarded
     a prestigious Undergraduate Research and Creativity Award (URCA) from the Undergraduate
     Research, Scholarship, and Creativity Office at UNCG. The award will support Caroline's
@@ -305,3 +394,5 @@
 
 - date: '2018'
   title: 2018 North Carolina Cognition Conference
+  image: 2018-nc-cognition-conference.jpg
+  image_alt: "Tim Alexander, Dr. Wahlheim, and keynote speaker Dr. Ian Dobbins discussing a MAC Lab poster"
