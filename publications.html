@@ -4,30 +4,25 @@ title: Publications
 permalink: /publications/
 ---
 
-{% assign by_year = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+{% comment %}
+Papers marked "in_press: true" in _data/publications.yml are listed first,
+under In Press. The heading appears only when at least one paper is marked.
+All other papers are grouped by year, newest first.
+{% endcomment %}
+
+{% assign in_press = site.data.publications | where_exp: "p", "p.in_press == true" %}
+{% if in_press.size > 0 %}
+<h2>In Press</h2>
+<ul class="pub-list">
+  {% for pub in in_press %}{% include pub-item.html pub=pub %}{% endfor %}
+</ul>
+{% endif %}
+
+{% assign published = site.data.publications | where_exp: "p", "p.in_press != true" %}
+{% assign by_year = published | group_by: "year" | sort: "name" | reverse %}
 {% for group in by_year %}
 <h2>{{ group.name }}</h2>
 <ul class="pub-list">
-  {% for pub in group.items %}
-  {% assign last_char = pub.title | slice: -1 %}
-  {% if pub.pdf %}
-    {% assign title_url = pub.pdf | prepend: '/assets/pdf/' | relative_url %}
-  {% else %}
-    {% assign title_url = pub.link %}
-  {% endif %}
-  <li>
-    {{ pub.authors }} ({{ pub.year }}).
-    {% if title_url %}<a class="pub-title" href="{{ title_url }}">{{ pub.title }}</a>{% else %}<span class="pub-title">{{ pub.title }}</span>{% endif %}{% if last_char != "?" %}.{% endif %}
-    <em>{{ pub.venue }}</em>.
-    {% if pub.doi or pub.osf or pub.data %}
-    <span class="pub-links">
-      {% if pub.doi %}<a href="https://doi.org/{{ pub.doi }}">DOI</a>{% endif %}
-      {% if pub.osf %}<a href="{{ pub.osf }}">OSF</a>{% endif %}
-      {% if pub.data %}<a href="{{ pub.data }}">Data</a>{% endif %}
-    </span>
-    {% endif %}
-    {% if pub.note %}<span class="pub-note">{{ pub.note }}</span>{% endif %}
-  </li>
-  {% endfor %}
+  {% for pub in group.items %}{% include pub-item.html pub=pub %}{% endfor %}
 </ul>
 {% endfor %}

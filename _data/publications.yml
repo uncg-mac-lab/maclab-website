@@ -10,11 +10,17 @@
 #   osf:   OSF project page
 #   data:  data set link (optional)
 #   note:  shown after the citation, e.g. an award (optional)
+#   in_press: true lists the paper under "In Press" at the top of the page
+#          instead of under its year. Use it for accepted papers and advance
+#          online publications that are not yet in an issue. When the paper
+#          appears in an issue, delete this line, set year to the issue's year,
+#          and give the volume, issue and pages in venue.
 #   featured: lists the paper under "Selected publications" for a theme on the
 #          Research page: [updating], [discrimination] or [differences]
 #          (a paper can be in more than one, e.g. [updating, differences])
 
 - year: 2026
+  in_press: true
   authors: Goldman, A. C., Leonard, A. M., Kemp, P. L., & Wahlheim, C. N.
   title: Reminders of false information during corrections enhance subsequent memory in older
     and younger adults
@@ -25,6 +31,7 @@
   osf: https://osf.io/n2m3p
 
 - year: 2026
+  in_press: true
   authors: Seo, M. S., Wahlheim, C. N., & Giovanello, K. S.
   title: Stronger mnemonic prediction errors can disproportionately impair memory updating
     in older adults
