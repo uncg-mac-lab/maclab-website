@@ -5,13 +5,18 @@
 # Each year, or whenever plans change:
 #   1. Change "term" to the entry term the notice is about.
 #   2. Set "considering" to true or false for each program.
+#
+# "url" is the department page that describes the program; the program name
+# links to it.
 
 term: Fall 2027
 
 programs:
   - name: Terminal MA in General Experimental Psychology
+    url: https://psy.uncg.edu/graduate-program/#ma
     considering: true
   - name: PhD, including the MA-to-PhD track
+    url: https://psy.uncg.edu/phd-in-cognitive-psychology/
     applicants: doctoral applicants
     considering: false
 

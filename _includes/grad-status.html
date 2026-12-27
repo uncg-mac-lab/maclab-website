@@ -7,7 +7,7 @@
 <div class="grad-status">
   {% for program in grad.programs %}
   <div class="grad-program{% if program.considering %} is-open{% endif %}">
-    <h3>{{ program.name }}</h3>
+    <h3>{% if program.url %}<a href="{{ program.url }}">{{ program.name }}</a>{% else %}{{ program.name }}{% endif %}</h3>
     <p class="grad-label">{% if program.considering %}Considering applicants{% else %}Not considering applicants{% endif %}</p>
     <p>Dr. Wahlheim is {% unless program.considering %}not {% endunless %}considering {{ program.applicants | default: "applicants" }} for {{ grad.term | replace: " ", "&nbsp;" }}.</p>
     {% if include.contact_link and program.considering %}<p class="grad-contact"><a href="{{ '/join/#apply' | relative_url }}">How to get in touch &rarr;</a></p>{% endif %}
