@@ -66,6 +66,13 @@ areas:
 
 <div class="container">{% include divider.html %}</div>
 
+<section class="container grad-section" aria-labelledby="grad-heading">
+  <h2 id="grad-heading" class="centered-heading">Prospective graduate students</h2>
+  {% include grad-status.html contact_link=true %}
+</section>
+
+<div class="container">{% include divider.html %}</div>
+
 <section class="container home-columns">
   <div>
     {% include news.html limit=5 %}
@@ -83,7 +90,7 @@ areas:
   <div class="container join-inner">
     <div>
       <h2 id="join-heading">Join the lab</h2>
-      <p>We welcome inquiries from prospective graduate students and from undergraduates interested in research assistantships.</p>
+      <p>Find out how to apply for a research assistantship or ask about graduate study in the lab.</p>
     </div>
     <a class="button button-dark" href="{{ '/join/' | relative_url }}">How to get involved</a>
   </div>

@@ -1,0 +1,19 @@
+# Prospective graduate students: whether Dr. Wahlheim is considering applicants.
+# The home page and the Join Us page both read this file, so edit it once and
+# both pages update.
+#
+# Each year, or whenever plans change:
+#   1. Change "term" to the entry term the notice is about.
+#   2. Set "considering" to true or false for each program.
+
+term: Fall 2027
+
+programs:
+  - name: Terminal MA in General Experimental Psychology
+    considering: true
+  - name: PhD, including the MA-to-PhD track
+    applicants: doctoral applicants
+    considering: false
+
+# The department's page with programs and deadlines.
+department_url: https://psy.uncg.edu/graduate-admissions/
