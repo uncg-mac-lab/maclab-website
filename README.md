@@ -18,6 +18,7 @@ icon, then "Commit changes"). The live site updates about a minute later.
 | Home page text (headline, intro, research blurbs) | the top of `index.html` |
 | Banner, lab mark, research icons | `assets/img/` (`banner-waves.svg`, `lab-mark.svg`, `icons/`) |
 | Research page (text, figures, selected publications) | `research.html` (figures in `assets/img/research/`; selected papers are tagged `featured:` in `_data/publications.yml`) |
+| Whether graduate applicants are being considered, and for which term (home page and Join Us page) | `_data/graduate_admissions.yml` |
 | Join Us page | `join.md` |
 | Join Us email buttons (subject lines and the outline filled into the email) | `_includes/apply-email.html` |
 | Colors and layout | `assets/css/style.css` |

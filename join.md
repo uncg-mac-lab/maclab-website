@@ -18,6 +18,8 @@ research assistants in the lab. To apply, follow the steps under
 
 ## Graduate students
 
+{% include grad-status.html %}
+
 Dr. Wahlheim is pursuing projects on memory, misinformation, beliefs, and
 cognitive aging, and would be delighted to talk with bright, motivated students
 about research opportunities in the lab. See the [Research]({{ '/research/' | relative_url }})

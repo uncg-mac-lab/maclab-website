@@ -456,6 +456,72 @@ img {
   text-decoration: underline;
 }
 
+/* ---------- Prospective graduate students (home page and Join Us) ---------- */
+.grad-section {
+  padding-bottom: 2rem;
+}
+
+.grad-status {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.grad-section .grad-status {
+  max-width: 54rem;
+  margin: 0 auto;
+}
+
+.grad-program {
+  padding: 1.25rem 1.5rem 1.35rem;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--muted);
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.grad-program.is-open {
+  background: var(--cream);
+  border-top-color: var(--gold);
+}
+
+.grad-program h3 {
+  margin: 0;
+}
+
+.grad-program p {
+  margin: 0.6rem 0 0;
+}
+
+.grad-program .grad-label {
+  display: inline-block;
+  padding: 0.15rem 0.65rem;
+  border: 1px solid var(--muted);
+  border-radius: var(--radius);
+  background: #fff;
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.grad-program.is-open .grad-label {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+
+.grad-contact {
+  font-weight: 600;
+}
+
+.grad-note {
+  margin: 1.25rem 0 0;
+}
+
+.grad-section .grad-note {
+  text-align: center;
+}
+
 /* ---------- Home: news and publications ---------- */
 .section-heading {
   font-size: 1.5rem;
@@ -1036,6 +1102,11 @@ img {
 
   .apply-box {
     padding: 1.1rem 1rem 1rem;
+  }
+
+  .grad-status {
+    grid-template-columns: 1fr;
+    gap: 1rem;
   }
 
   .news-list li {
